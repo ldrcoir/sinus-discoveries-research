@@ -1,0 +1,30 @@
+{
+  "hankel_3x3_primes": [
+    {
+      "start": 2,
+      "primes": [
+        2,
+        3,
+        5,
+        7,
+        11
+      ],
+      "det": -2,
+      "class": "OTHER"
+    }
+  ],
+  "hankel_4x4_primes": [],
+  "hankel_5x5_primes": [],
+  "circulant_primes": [
+    {
+      "n": 2,
+      "start": 2,
+      "primes": [
+        2,
+        3
+      ],
+      "det": -5,
+      "class": "NEG"
+    }
+  ]
+}

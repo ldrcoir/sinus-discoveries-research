@@ -1,0 +1,116 @@
+{
+  "xor_simple": [
+    {
+      "n": 2,
+      "total": 30,
+      "prime_count": 0,
+      "composite_count": 30,
+      "zero_count": 0,
+      "pos": 0,
+      "neg": 0,
+      "other": 0
+    },
+    {
+      "n": 3,
+      "total": 30,
+      "prime_count": 0,
+      "composite_count": 30,
+      "zero_count": 0,
+      "pos": 0,
+      "neg": 0,
+      "other": 0
+    },
+    {
+      "n": 4,
+      "total": 30,
+      "prime_count": 0,
+      "composite_count": 30,
+      "zero_count": 0,
+      "pos": 0,
+      "neg": 0,
+      "other": 0
+    },
+    {
+      "n": 5,
+      "total": 30,
+      "prime_count": 0,
+      "composite_count": 25,
+      "zero_count": 5,
+      "pos": 0,
+      "neg": 0,
+      "other": 0
+    },
+    {
+      "n": 6,
+      "total": 30,
+      "prime_count": 0,
+      "composite_count": 11,
+      "zero_count": 19,
+      "pos": 0,
+      "neg": 0,
+      "other": 0
+    },
+    {
+      "n": 7,
+      "total": 30,
+      "prime_count": 0,
+      "composite_count": 0,
+      "zero_count": 30,
+      "pos": 0,
+      "neg": 0,
+      "other": 0
+    }
+  ],
+  "xor_plus_identity": [
+    {
+      "n": 2,
+      "total": 30,
+      "prime_count": 5,
+      "composite_count": 24,
+      "zero_count": 1
+    },
+    {
+      "n": 3,
+      "total": 30,
+      "prime_count": 12,
+      "composite_count": 18,
+      "zero_count": 0
+    },
+    {
+      "n": 4,
+      "total": 30,
+      "prime_count": 7,
+      "composite_count": 23,
+      "zero_count": 0
+    }
+  ],
+  "xor_plus_smith": [
+    {
+      "n": 2,
+      "total": 30,
+      "prime_count": 12,
+      "composite_count": 18,
+      "zero_count": 0,
+      "pos": 6,
+      "neg": 6
+    },
+    {
+      "n": 3,
+      "total": 30,
+      "prime_count": 1,
+      "composite_count": 29,
+      "zero_count": 0,
+      "pos": 0,
+      "neg": 1
+    },
+    {
+      "n": 4,
+      "total": 30,
+      "prime_count": 0,
+      "composite_count": 30,
+      "zero_count": 0,
+      "pos": 0,
+      "neg": 0
+    }
+  ]
+}

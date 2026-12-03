@@ -1,0 +1,10566 @@
+{
+  "total_matrices": 364,
+  "prime_det_count": 0,
+  "composite_det_count": 364,
+  "zero_det_count": 0,
+  "pos_det_count": 140,
+  "neg_det_count": 224,
+  "matrices": [
+    {
+      "i": 1,
+      "p1": 5,
+      "p2": 7,
+      "p3": 11,
+      "p4": 13,
+      "matrix": [
+        [
+          5,
+          7
+        ],
+        [
+          11,
+          13
+        ]
+      ],
+      "det": -12,
+      "abs_det": 12,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 3"
+    },
+    {
+      "i": 2,
+      "p1": 7,
+      "p2": 11,
+      "p3": 13,
+      "p4": 17,
+      "matrix": [
+        [
+          7,
+          11
+        ],
+        [
+          13,
+          17
+        ]
+      ],
+      "det": -24,
+      "abs_det": 24,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2^3 × 3"
+    },
+    {
+      "i": 3,
+      "p1": 11,
+      "p2": 13,
+      "p3": 17,
+      "p4": 19,
+      "matrix": [
+        [
+          11,
+          13
+        ],
+        [
+          17,
+          19
+        ]
+      ],
+      "det": -12,
+      "abs_det": 12,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 3"
+    },
+    {
+      "i": 4,
+      "p1": 13,
+      "p2": 17,
+      "p3": 19,
+      "p4": 23,
+      "matrix": [
+        [
+          13,
+          17
+        ],
+        [
+          19,
+          23
+        ]
+      ],
+      "det": -24,
+      "abs_det": 24,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 3"
+    },
+    {
+      "i": 5,
+      "p1": 17,
+      "p2": 19,
+      "p3": 23,
+      "p4": 29,
+      "matrix": [
+        [
+          17,
+          19
+        ],
+        [
+          23,
+          29
+        ]
+      ],
+      "det": 56,
+      "abs_det": 56,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2^3 × 7"
+    },
+    {
+      "i": 6,
+      "p1": 19,
+      "p2": 23,
+      "p3": 29,
+      "p4": 31,
+      "matrix": [
+        [
+          19,
+          23
+        ],
+        [
+          29,
+          31
+        ]
+      ],
+      "det": -78,
+      "abs_det": 78,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 3 × 13"
+    },
+    {
+      "i": 7,
+      "p1": 23,
+      "p2": 29,
+      "p3": 31,
+      "p4": 37,
+      "matrix": [
+        [
+          23,
+          29
+        ],
+        [
+          31,
+          37
+        ]
+      ],
+      "det": -48,
+      "abs_det": 48,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^4 × 3"
+    },
+    {
+      "i": 8,
+      "p1": 29,
+      "p2": 31,
+      "p3": 37,
+      "p4": 41,
+      "matrix": [
+        [
+          29,
+          31
+        ],
+        [
+          37,
+          41
+        ]
+      ],
+      "det": 42,
+      "abs_det": 42,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2 × 3 × 7"
+    },
+    {
+      "i": 9,
+      "p1": 31,
+      "p2": 37,
+      "p3": 41,
+      "p4": 43,
+      "matrix": [
+        [
+          31,
+          37
+        ],
+        [
+          41,
+          43
+        ]
+      ],
+      "det": -184,
+      "abs_det": 184,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 23"
+    },
+    {
+      "i": 10,
+      "p1": 37,
+      "p2": 41,
+      "p3": 43,
+      "p4": 47,
+      "matrix": [
+        [
+          37,
+          41
+        ],
+        [
+          43,
+          47
+        ]
+      ],
+      "det": -24,
+      "abs_det": 24,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 3"
+    },
+    {
+      "i": 11,
+      "p1": 41,
+      "p2": 43,
+      "p3": 47,
+      "p4": 53,
+      "matrix": [
+        [
+          41,
+          43
+        ],
+        [
+          47,
+          53
+        ]
+      ],
+      "det": 152,
+      "abs_det": 152,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2^3 × 19"
+    },
+    {
+      "i": 12,
+      "p1": 43,
+      "p2": 47,
+      "p3": 53,
+      "p4": 59,
+      "matrix": [
+        [
+          43,
+          47
+        ],
+        [
+          53,
+          59
+        ]
+      ],
+      "det": 46,
+      "abs_det": 46,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2 × 23"
+    },
+    {
+      "i": 13,
+      "p1": 47,
+      "p2": 53,
+      "p3": 59,
+      "p4": 61,
+      "matrix": [
+        [
+          47,
+          53
+        ],
+        [
+          59,
+          61
+        ]
+      ],
+      "det": -260,
+      "abs_det": 260,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 5 × 13"
+    },
+    {
+      "i": 14,
+      "p1": 53,
+      "p2": 59,
+      "p3": 61,
+      "p4": 67,
+      "matrix": [
+        [
+          53,
+          59
+        ],
+        [
+          61,
+          67
+        ]
+      ],
+      "det": -48,
+      "abs_det": 48,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^4 × 3"
+    },
+    {
+      "i": 15,
+      "p1": 59,
+      "p2": 61,
+      "p3": 67,
+      "p4": 71,
+      "matrix": [
+        [
+          59,
+          61
+        ],
+        [
+          67,
+          71
+        ]
+      ],
+      "det": 102,
+      "abs_det": 102,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2 × 3 × 17"
+    },
+    {
+      "i": 16,
+      "p1": 61,
+      "p2": 67,
+      "p3": 71,
+      "p4": 73,
+      "matrix": [
+        [
+          61,
+          67
+        ],
+        [
+          71,
+          73
+        ]
+      ],
+      "det": -304,
+      "abs_det": 304,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^4 × 19"
+    },
+    {
+      "i": 17,
+      "p1": 67,
+      "p2": 71,
+      "p3": 73,
+      "p4": 79,
+      "matrix": [
+        [
+          67,
+          71
+        ],
+        [
+          73,
+          79
+        ]
+      ],
+      "det": 110,
+      "abs_det": 110,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2 × 5 × 11"
+    },
+    {
+      "i": 18,
+      "p1": 71,
+      "p2": 73,
+      "p3": 79,
+      "p4": 83,
+      "matrix": [
+        [
+          71,
+          73
+        ],
+        [
+          79,
+          83
+        ]
+      ],
+      "det": 126,
+      "abs_det": 126,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2 × 3^2 × 7"
+    },
+    {
+      "i": 19,
+      "p1": 73,
+      "p2": 79,
+      "p3": 83,
+      "p4": 89,
+      "matrix": [
+        [
+          73,
+          79
+        ],
+        [
+          83,
+          89
+        ]
+      ],
+      "det": -60,
+      "abs_det": 60,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 3 × 5"
+    },
+    {
+      "i": 20,
+      "p1": 79,
+      "p2": 83,
+      "p3": 89,
+      "p4": 97,
+      "matrix": [
+        [
+          79,
+          83
+        ],
+        [
+          89,
+          97
+        ]
+      ],
+      "det": 276,
+      "abs_det": 276,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2^2 × 3 × 23"
+    },
+    {
+      "i": 21,
+      "p1": 83,
+      "p2": 89,
+      "p3": 97,
+      "p4": 101,
+      "matrix": [
+        [
+          83,
+          89
+        ],
+        [
+          97,
+          101
+        ]
+      ],
+      "det": -250,
+      "abs_det": 250,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 5^3"
+    },
+    {
+      "i": 22,
+      "p1": 89,
+      "p2": 97,
+      "p3": 101,
+      "p4": 103,
+      "matrix": [
+        [
+          89,
+          97
+        ],
+        [
+          101,
+          103
+        ]
+      ],
+      "det": -630,
+      "abs_det": 630,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 3^2 × 5 × 7"
+    },
+    {
+      "i": 23,
+      "p1": 97,
+      "p2": 101,
+      "p3": 103,
+      "p4": 107,
+      "matrix": [
+        [
+          97,
+          101
+        ],
+        [
+          103,
+          107
+        ]
+      ],
+      "det": -24,
+      "abs_det": 24,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 3"
+    },
+    {
+      "i": 24,
+      "p1": 101,
+      "p2": 103,
+      "p3": 107,
+      "p4": 109,
+      "matrix": [
+        [
+          101,
+          103
+        ],
+        [
+          107,
+          109
+        ]
+      ],
+      "det": -12,
+      "abs_det": 12,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 3"
+    },
+    {
+      "i": 25,
+      "p1": 103,
+      "p2": 107,
+      "p3": 109,
+      "p4": 113,
+      "matrix": [
+        [
+          103,
+          107
+        ],
+        [
+          109,
+          113
+        ]
+      ],
+      "det": -24,
+      "abs_det": 24,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2^3 × 3"
+    },
+    {
+      "i": 26,
+      "p1": 107,
+      "p2": 109,
+      "p3": 113,
+      "p4": 127,
+      "matrix": [
+        [
+          107,
+          109
+        ],
+        [
+          113,
+          127
+        ]
+      ],
+      "det": 1272,
+      "abs_det": 1272,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^3 × 3 × 53"
+    },
+    {
+      "i": 27,
+      "p1": 109,
+      "p2": 113,
+      "p3": 127,
+      "p4": 131,
+      "matrix": [
+        [
+          109,
+          113
+        ],
+        [
+          127,
+          131
+        ]
+      ],
+      "det": -72,
+      "abs_det": 72,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 3^2"
+    },
+    {
+      "i": 28,
+      "p1": 113,
+      "p2": 127,
+      "p3": 131,
+      "p4": 137,
+      "matrix": [
+        [
+          113,
+          127
+        ],
+        [
+          131,
+          137
+        ]
+      ],
+      "det": -1156,
+      "abs_det": 1156,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 17^2"
+    },
+    {
+      "i": 29,
+      "p1": 127,
+      "p2": 131,
+      "p3": 137,
+      "p4": 139,
+      "matrix": [
+        [
+          127,
+          131
+        ],
+        [
+          137,
+          139
+        ]
+      ],
+      "det": -294,
+      "abs_det": 294,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 3 × 7^2"
+    },
+    {
+      "i": 30,
+      "p1": 131,
+      "p2": 137,
+      "p3": 139,
+      "p4": 149,
+      "matrix": [
+        [
+          131,
+          137
+        ],
+        [
+          139,
+          149
+        ]
+      ],
+      "det": 476,
+      "abs_det": 476,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2^2 × 7 × 17"
+    },
+    {
+      "i": 31,
+      "p1": 137,
+      "p2": 139,
+      "p3": 149,
+      "p4": 151,
+      "matrix": [
+        [
+          137,
+          139
+        ],
+        [
+          149,
+          151
+        ]
+      ],
+      "det": -24,
+      "abs_det": 24,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 3"
+    },
+    {
+      "i": 32,
+      "p1": 139,
+      "p2": 149,
+      "p3": 151,
+      "p4": 157,
+      "matrix": [
+        [
+          139,
+          149
+        ],
+        [
+          151,
+          157
+        ]
+      ],
+      "det": -676,
+      "abs_det": 676,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 13^2"
+    },
+    {
+      "i": 33,
+      "p1": 149,
+      "p2": 151,
+      "p3": 157,
+      "p4": 163,
+      "matrix": [
+        [
+          149,
+          151
+        ],
+        [
+          157,
+          163
+        ]
+      ],
+      "det": 580,
+      "abs_det": 580,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^2 × 5 × 29"
+    },
+    {
+      "i": 34,
+      "p1": 151,
+      "p2": 157,
+      "p3": 163,
+      "p4": 167,
+      "matrix": [
+        [
+          151,
+          157
+        ],
+        [
+          163,
+          167
+        ]
+      ],
+      "det": -374,
+      "abs_det": 374,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 11 × 17"
+    },
+    {
+      "i": 35,
+      "p1": 157,
+      "p2": 163,
+      "p3": 167,
+      "p4": 173,
+      "matrix": [
+        [
+          157,
+          163
+        ],
+        [
+          167,
+          173
+        ]
+      ],
+      "det": -60,
+      "abs_det": 60,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 3 × 5"
+    },
+    {
+      "i": 36,
+      "p1": 163,
+      "p2": 167,
+      "p3": 173,
+      "p4": 179,
+      "matrix": [
+        [
+          163,
+          167
+        ],
+        [
+          173,
+          179
+        ]
+      ],
+      "det": 286,
+      "abs_det": 286,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2 × 11 × 13"
+    },
+    {
+      "i": 37,
+      "p1": 167,
+      "p2": 173,
+      "p3": 179,
+      "p4": 181,
+      "matrix": [
+        [
+          167,
+          173
+        ],
+        [
+          179,
+          181
+        ]
+      ],
+      "det": -740,
+      "abs_det": 740,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 5 × 37"
+    },
+    {
+      "i": 38,
+      "p1": 173,
+      "p2": 179,
+      "p3": 181,
+      "p4": 191,
+      "matrix": [
+        [
+          173,
+          179
+        ],
+        [
+          181,
+          191
+        ]
+      ],
+      "det": 644,
+      "abs_det": 644,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^2 × 7 × 23"
+    },
+    {
+      "i": 39,
+      "p1": 179,
+      "p2": 181,
+      "p3": 191,
+      "p4": 193,
+      "matrix": [
+        [
+          179,
+          181
+        ],
+        [
+          191,
+          193
+        ]
+      ],
+      "det": -24,
+      "abs_det": 24,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^3 × 3"
+    },
+    {
+      "i": 40,
+      "p1": 181,
+      "p2": 191,
+      "p3": 193,
+      "p4": 197,
+      "matrix": [
+        [
+          181,
+          191
+        ],
+        [
+          193,
+          197
+        ]
+      ],
+      "det": -1206,
+      "abs_det": 1206,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 3^2 × 67"
+    },
+    {
+      "i": 41,
+      "p1": 191,
+      "p2": 193,
+      "p3": 197,
+      "p4": 199,
+      "matrix": [
+        [
+          191,
+          193
+        ],
+        [
+          197,
+          199
+        ]
+      ],
+      "det": -12,
+      "abs_det": 12,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 3"
+    },
+    {
+      "i": 42,
+      "p1": 193,
+      "p2": 197,
+      "p3": 199,
+      "p4": 211,
+      "matrix": [
+        [
+          193,
+          197
+        ],
+        [
+          199,
+          211
+        ]
+      ],
+      "det": 1520,
+      "abs_det": 1520,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2^4 × 5 × 19"
+    },
+    {
+      "i": 43,
+      "p1": 197,
+      "p2": 199,
+      "p3": 211,
+      "p4": 223,
+      "matrix": [
+        [
+          197,
+          199
+        ],
+        [
+          211,
+          223
+        ]
+      ],
+      "det": 1942,
+      "abs_det": 1942,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2 × 971"
+    },
+    {
+      "i": 44,
+      "p1": 199,
+      "p2": 211,
+      "p3": 223,
+      "p4": 227,
+      "matrix": [
+        [
+          199,
+          211
+        ],
+        [
+          223,
+          227
+        ]
+      ],
+      "det": -1880,
+      "abs_det": 1880,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 5 × 47"
+    },
+    {
+      "i": 45,
+      "p1": 211,
+      "p2": 223,
+      "p3": 227,
+      "p4": 229,
+      "matrix": [
+        [
+          211,
+          223
+        ],
+        [
+          227,
+          229
+        ]
+      ],
+      "det": -2302,
+      "abs_det": 2302,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 1151"
+    },
+    {
+      "i": 46,
+      "p1": 223,
+      "p2": 227,
+      "p3": 229,
+      "p4": 233,
+      "matrix": [
+        [
+          223,
+          227
+        ],
+        [
+          229,
+          233
+        ]
+      ],
+      "det": -24,
+      "abs_det": 24,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2^3 × 3"
+    },
+    {
+      "i": 47,
+      "p1": 227,
+      "p2": 229,
+      "p3": 233,
+      "p4": 239,
+      "matrix": [
+        [
+          227,
+          229
+        ],
+        [
+          233,
+          239
+        ]
+      ],
+      "det": 896,
+      "abs_det": 896,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^7 × 7"
+    },
+    {
+      "i": 48,
+      "p1": 229,
+      "p2": 233,
+      "p3": 239,
+      "p4": 241,
+      "matrix": [
+        [
+          229,
+          233
+        ],
+        [
+          239,
+          241
+        ]
+      ],
+      "det": -498,
+      "abs_det": 498,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 3 × 83"
+    },
+    {
+      "i": 49,
+      "p1": 233,
+      "p2": 239,
+      "p3": 241,
+      "p4": 251,
+      "matrix": [
+        [
+          233,
+          239
+        ],
+        [
+          241,
+          251
+        ]
+      ],
+      "det": 884,
+      "abs_det": 884,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^2 × 13 × 17"
+    },
+    {
+      "i": 50,
+      "p1": 239,
+      "p2": 241,
+      "p3": 251,
+      "p4": 257,
+      "matrix": [
+        [
+          239,
+          241
+        ],
+        [
+          251,
+          257
+        ]
+      ],
+      "det": 932,
+      "abs_det": 932,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2^2 × 233"
+    },
+    {
+      "i": 51,
+      "p1": 241,
+      "p2": 251,
+      "p3": 257,
+      "p4": 263,
+      "matrix": [
+        [
+          241,
+          251
+        ],
+        [
+          257,
+          263
+        ]
+      ],
+      "det": -1124,
+      "abs_det": 1124,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 281"
+    },
+    {
+      "i": 52,
+      "p1": 251,
+      "p2": 257,
+      "p3": 263,
+      "p4": 269,
+      "matrix": [
+        [
+          251,
+          257
+        ],
+        [
+          263,
+          269
+        ]
+      ],
+      "det": -72,
+      "abs_det": 72,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^3 × 3^2"
+    },
+    {
+      "i": 53,
+      "p1": 257,
+      "p2": 263,
+      "p3": 269,
+      "p4": 271,
+      "matrix": [
+        [
+          257,
+          263
+        ],
+        [
+          269,
+          271
+        ]
+      ],
+      "det": -1100,
+      "abs_det": 1100,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 5^2 × 11"
+    },
+    {
+      "i": 54,
+      "p1": 263,
+      "p2": 269,
+      "p3": 271,
+      "p4": 277,
+      "matrix": [
+        [
+          263,
+          269
+        ],
+        [
+          271,
+          277
+        ]
+      ],
+      "det": -48,
+      "abs_det": 48,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^4 × 3"
+    },
+    {
+      "i": 55,
+      "p1": 269,
+      "p2": 271,
+      "p3": 277,
+      "p4": 281,
+      "matrix": [
+        [
+          269,
+          271
+        ],
+        [
+          277,
+          281
+        ]
+      ],
+      "det": 522,
+      "abs_det": 522,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2 × 3^2 × 29"
+    },
+    {
+      "i": 56,
+      "p1": 271,
+      "p2": 277,
+      "p3": 281,
+      "p4": 283,
+      "matrix": [
+        [
+          271,
+          277
+        ],
+        [
+          281,
+          283
+        ]
+      ],
+      "det": -1144,
+      "abs_det": 1144,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 11 × 13"
+    },
+    {
+      "i": 57,
+      "p1": 277,
+      "p2": 281,
+      "p3": 283,
+      "p4": 293,
+      "matrix": [
+        [
+          277,
+          281
+        ],
+        [
+          283,
+          293
+        ]
+      ],
+      "det": 1638,
+      "abs_det": 1638,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2 × 3^2 × 7 × 13"
+    },
+    {
+      "i": 58,
+      "p1": 281,
+      "p2": 283,
+      "p3": 293,
+      "p4": 307,
+      "matrix": [
+        [
+          281,
+          283
+        ],
+        [
+          293,
+          307
+        ]
+      ],
+      "det": 3348,
+      "abs_det": 3348,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^2 × 3^3 × 31"
+    },
+    {
+      "i": 59,
+      "p1": 283,
+      "p2": 293,
+      "p3": 307,
+      "p4": 311,
+      "matrix": [
+        [
+          283,
+          293
+        ],
+        [
+          307,
+          311
+        ]
+      ],
+      "det": -1938,
+      "abs_det": 1938,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 3 × 17 × 19"
+    },
+    {
+      "i": 60,
+      "p1": 293,
+      "p2": 307,
+      "p3": 311,
+      "p4": 313,
+      "matrix": [
+        [
+          293,
+          307
+        ],
+        [
+          311,
+          313
+        ]
+      ],
+      "det": -3768,
+      "abs_det": 3768,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^3 × 3 × 157"
+    },
+    {
+      "i": 61,
+      "p1": 307,
+      "p2": 311,
+      "p3": 313,
+      "p4": 317,
+      "matrix": [
+        [
+          307,
+          311
+        ],
+        [
+          313,
+          317
+        ]
+      ],
+      "det": -24,
+      "abs_det": 24,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2^3 × 3"
+    },
+    {
+      "i": 62,
+      "p1": 311,
+      "p2": 313,
+      "p3": 317,
+      "p4": 331,
+      "matrix": [
+        [
+          311,
+          313
+        ],
+        [
+          317,
+          331
+        ]
+      ],
+      "det": 3720,
+      "abs_det": 3720,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^3 × 3 × 5 × 31"
+    },
+    {
+      "i": 63,
+      "p1": 313,
+      "p2": 317,
+      "p3": 331,
+      "p4": 337,
+      "matrix": [
+        [
+          313,
+          317
+        ],
+        [
+          331,
+          337
+        ]
+      ],
+      "det": 554,
+      "abs_det": 554,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2 × 277"
+    },
+    {
+      "i": 64,
+      "p1": 317,
+      "p2": 331,
+      "p3": 337,
+      "p4": 347,
+      "matrix": [
+        [
+          317,
+          331
+        ],
+        [
+          337,
+          347
+        ]
+      ],
+      "det": -1548,
+      "abs_det": 1548,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 3^2 × 43"
+    },
+    {
+      "i": 65,
+      "p1": 331,
+      "p2": 337,
+      "p3": 347,
+      "p4": 349,
+      "matrix": [
+        [
+          331,
+          337
+        ],
+        [
+          347,
+          349
+        ]
+      ],
+      "det": -1420,
+      "abs_det": 1420,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 5 × 71"
+    },
+    {
+      "i": 66,
+      "p1": 337,
+      "p2": 347,
+      "p3": 349,
+      "p4": 353,
+      "matrix": [
+        [
+          337,
+          347
+        ],
+        [
+          349,
+          353
+        ]
+      ],
+      "det": -2142,
+      "abs_det": 2142,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 3^2 × 7 × 17"
+    },
+    {
+      "i": 67,
+      "p1": 347,
+      "p2": 349,
+      "p3": 353,
+      "p4": 359,
+      "matrix": [
+        [
+          347,
+          349
+        ],
+        [
+          353,
+          359
+        ]
+      ],
+      "det": 1376,
+      "abs_det": 1376,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^5 × 43"
+    },
+    {
+      "i": 68,
+      "p1": 349,
+      "p2": 353,
+      "p3": 359,
+      "p4": 367,
+      "matrix": [
+        [
+          349,
+          353
+        ],
+        [
+          359,
+          367
+        ]
+      ],
+      "det": 1356,
+      "abs_det": 1356,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2^2 × 3 × 113"
+    },
+    {
+      "i": 69,
+      "p1": 353,
+      "p2": 359,
+      "p3": 367,
+      "p4": 373,
+      "matrix": [
+        [
+          353,
+          359
+        ],
+        [
+          367,
+          373
+        ]
+      ],
+      "det": -84,
+      "abs_det": 84,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 3 × 7"
+    },
+    {
+      "i": 70,
+      "p1": 359,
+      "p2": 367,
+      "p3": 373,
+      "p4": 379,
+      "matrix": [
+        [
+          359,
+          367
+        ],
+        [
+          373,
+          379
+        ]
+      ],
+      "det": -830,
+      "abs_det": 830,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 5 × 83"
+    },
+    {
+      "i": 71,
+      "p1": 367,
+      "p2": 373,
+      "p3": 379,
+      "p4": 383,
+      "matrix": [
+        [
+          367,
+          373
+        ],
+        [
+          379,
+          383
+        ]
+      ],
+      "det": -806,
+      "abs_det": 806,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 13 × 31"
+    },
+    {
+      "i": 72,
+      "p1": 373,
+      "p2": 379,
+      "p3": 383,
+      "p4": 389,
+      "matrix": [
+        [
+          373,
+          379
+        ],
+        [
+          383,
+          389
+        ]
+      ],
+      "det": -60,
+      "abs_det": 60,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 3 × 5"
+    },
+    {
+      "i": 73,
+      "p1": 379,
+      "p2": 383,
+      "p3": 389,
+      "p4": 397,
+      "matrix": [
+        [
+          379,
+          383
+        ],
+        [
+          389,
+          397
+        ]
+      ],
+      "det": 1476,
+      "abs_det": 1476,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2^2 × 3^2 × 41"
+    },
+    {
+      "i": 74,
+      "p1": 383,
+      "p2": 389,
+      "p3": 397,
+      "p4": 401,
+      "matrix": [
+        [
+          383,
+          389
+        ],
+        [
+          397,
+          401
+        ]
+      ],
+      "det": -850,
+      "abs_det": 850,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 5^2 × 17"
+    },
+    {
+      "i": 75,
+      "p1": 389,
+      "p2": 397,
+      "p3": 401,
+      "p4": 409,
+      "matrix": [
+        [
+          389,
+          397
+        ],
+        [
+          401,
+          409
+        ]
+      ],
+      "det": -96,
+      "abs_det": 96,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "POS",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2^5 × 3"
+    },
+    {
+      "i": 76,
+      "p1": 397,
+      "p2": 401,
+      "p3": 409,
+      "p4": 419,
+      "matrix": [
+        [
+          397,
+          401
+        ],
+        [
+          409,
+          419
+        ]
+      ],
+      "det": 2334,
+      "abs_det": 2334,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2 × 3 × 389"
+    },
+    {
+      "i": 77,
+      "p1": 401,
+      "p2": 409,
+      "p3": 419,
+      "p4": 421,
+      "matrix": [
+        [
+          401,
+          409
+        ],
+        [
+          419,
+          421
+        ]
+      ],
+      "det": -2550,
+      "abs_det": 2550,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 3 × 5^2 × 17"
+    },
+    {
+      "i": 78,
+      "p1": 409,
+      "p2": 419,
+      "p3": 421,
+      "p4": 431,
+      "matrix": [
+        [
+          409,
+          419
+        ],
+        [
+          421,
+          431
+        ]
+      ],
+      "det": -120,
+      "abs_det": 120,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 3 × 5"
+    },
+    {
+      "i": 79,
+      "p1": 419,
+      "p2": 421,
+      "p3": 431,
+      "p4": 433,
+      "matrix": [
+        [
+          419,
+          421
+        ],
+        [
+          431,
+          433
+        ]
+      ],
+      "det": -24,
+      "abs_det": 24,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^3 × 3"
+    },
+    {
+      "i": 80,
+      "p1": 421,
+      "p2": 431,
+      "p3": 433,
+      "p4": 439,
+      "matrix": [
+        [
+          421,
+          431
+        ],
+        [
+          433,
+          439
+        ]
+      ],
+      "det": -1804,
+      "abs_det": 1804,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 11 × 41"
+    },
+    {
+      "i": 81,
+      "p1": 431,
+      "p2": 433,
+      "p3": 439,
+      "p4": 443,
+      "matrix": [
+        [
+          431,
+          433
+        ],
+        [
+          439,
+          443
+        ]
+      ],
+      "det": 846,
+      "abs_det": 846,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2 × 3^2 × 47"
+    },
+    {
+      "i": 82,
+      "p1": 433,
+      "p2": 439,
+      "p3": 443,
+      "p4": 449,
+      "matrix": [
+        [
+          433,
+          439
+        ],
+        [
+          443,
+          449
+        ]
+      ],
+      "det": -60,
+      "abs_det": 60,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 3 × 5"
+    },
+    {
+      "i": 83,
+      "p1": 439,
+      "p2": 443,
+      "p3": 449,
+      "p4": 457,
+      "matrix": [
+        [
+          439,
+          443
+        ],
+        [
+          449,
+          457
+        ]
+      ],
+      "det": 1716,
+      "abs_det": 1716,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2^2 × 3 × 11 × 13"
+    },
+    {
+      "i": 84,
+      "p1": 443,
+      "p2": 449,
+      "p3": 457,
+      "p4": 461,
+      "matrix": [
+        [
+          443,
+          449
+        ],
+        [
+          457,
+          461
+        ]
+      ],
+      "det": -970,
+      "abs_det": 970,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 5 × 97"
+    },
+    {
+      "i": 85,
+      "p1": 449,
+      "p2": 457,
+      "p3": 461,
+      "p4": 463,
+      "matrix": [
+        [
+          449,
+          457
+        ],
+        [
+          461,
+          463
+        ]
+      ],
+      "det": -2790,
+      "abs_det": 2790,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 3^2 × 5 × 31"
+    },
+    {
+      "i": 86,
+      "p1": 457,
+      "p2": 461,
+      "p3": 463,
+      "p4": 467,
+      "matrix": [
+        [
+          457,
+          461
+        ],
+        [
+          463,
+          467
+        ]
+      ],
+      "det": -24,
+      "abs_det": 24,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 3"
+    },
+    {
+      "i": 87,
+      "p1": 461,
+      "p2": 463,
+      "p3": 467,
+      "p4": 479,
+      "matrix": [
+        [
+          461,
+          463
+        ],
+        [
+          467,
+          479
+        ]
+      ],
+      "det": 4598,
+      "abs_det": 4598,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2 × 11^2 × 19"
+    },
+    {
+      "i": 88,
+      "p1": 463,
+      "p2": 467,
+      "p3": 479,
+      "p4": 487,
+      "matrix": [
+        [
+          463,
+          467
+        ],
+        [
+          479,
+          487
+        ]
+      ],
+      "det": 1788,
+      "abs_det": 1788,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2^2 × 3 × 149"
+    },
+    {
+      "i": 89,
+      "p1": 467,
+      "p2": 479,
+      "p3": 487,
+      "p4": 491,
+      "matrix": [
+        [
+          467,
+          479
+        ],
+        [
+          487,
+          491
+        ]
+      ],
+      "det": -3976,
+      "abs_det": 3976,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 7 × 71"
+    },
+    {
+      "i": 90,
+      "p1": 479,
+      "p2": 487,
+      "p3": 491,
+      "p4": 499,
+      "matrix": [
+        [
+          479,
+          487
+        ],
+        [
+          491,
+          499
+        ]
+      ],
+      "det": -96,
+      "abs_det": 96,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^5 × 3"
+    },
+    {
+      "i": 91,
+      "p1": 487,
+      "p2": 491,
+      "p3": 499,
+      "p4": 503,
+      "matrix": [
+        [
+          487,
+          491
+        ],
+        [
+          499,
+          503
+        ]
+      ],
+      "det": -48,
+      "abs_det": 48,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^4 × 3"
+    },
+    {
+      "i": 92,
+      "p1": 491,
+      "p2": 499,
+      "p3": 503,
+      "p4": 509,
+      "matrix": [
+        [
+          491,
+          499
+        ],
+        [
+          503,
+          509
+        ]
+      ],
+      "det": -1078,
+      "abs_det": 1078,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 7^2 × 11"
+    },
+    {
+      "i": 93,
+      "p1": 499,
+      "p2": 503,
+      "p3": 509,
+      "p4": 521,
+      "matrix": [
+        [
+          499,
+          503
+        ],
+        [
+          509,
+          521
+        ]
+      ],
+      "det": 3952,
+      "abs_det": 3952,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2^4 × 13 × 19"
+    },
+    {
+      "i": 94,
+      "p1": 503,
+      "p2": 509,
+      "p3": 521,
+      "p4": 523,
+      "matrix": [
+        [
+          503,
+          509
+        ],
+        [
+          521,
+          523
+        ]
+      ],
+      "det": -2120,
+      "abs_det": 2120,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 5 × 53"
+    },
+    {
+      "i": 95,
+      "p1": 509,
+      "p2": 521,
+      "p3": 523,
+      "p4": 541,
+      "matrix": [
+        [
+          509,
+          521
+        ],
+        [
+          523,
+          541
+        ]
+      ],
+      "det": 2886,
+      "abs_det": 2886,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2 × 3 × 13 × 37"
+    },
+    {
+      "i": 96,
+      "p1": 521,
+      "p2": 523,
+      "p3": 541,
+      "p4": 547,
+      "matrix": [
+        [
+          521,
+          523
+        ],
+        [
+          541,
+          547
+        ]
+      ],
+      "det": 2044,
+      "abs_det": 2044,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^2 × 7 × 73"
+    },
+    {
+      "i": 97,
+      "p1": 523,
+      "p2": 541,
+      "p3": 547,
+      "p4": 557,
+      "matrix": [
+        [
+          523,
+          541
+        ],
+        [
+          547,
+          557
+        ]
+      ],
+      "det": -4616,
+      "abs_det": 4616,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^3 × 577"
+    },
+    {
+      "i": 98,
+      "p1": 541,
+      "p2": 547,
+      "p3": 557,
+      "p4": 563,
+      "matrix": [
+        [
+          541,
+          547
+        ],
+        [
+          557,
+          563
+        ]
+      ],
+      "det": -96,
+      "abs_det": 96,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^5 × 3"
+    },
+    {
+      "i": 99,
+      "p1": 547,
+      "p2": 557,
+      "p3": 563,
+      "p4": 569,
+      "matrix": [
+        [
+          547,
+          557
+        ],
+        [
+          563,
+          569
+        ]
+      ],
+      "det": -2348,
+      "abs_det": 2348,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 587"
+    },
+    {
+      "i": 100,
+      "p1": 557,
+      "p2": 563,
+      "p3": 569,
+      "p4": 571,
+      "matrix": [
+        [
+          557,
+          563
+        ],
+        [
+          569,
+          571
+        ]
+      ],
+      "det": -2300,
+      "abs_det": 2300,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 5^2 × 23"
+    },
+    {
+      "i": 101,
+      "p1": 563,
+      "p2": 569,
+      "p3": 571,
+      "p4": 577,
+      "matrix": [
+        [
+          563,
+          569
+        ],
+        [
+          571,
+          577
+        ]
+      ],
+      "det": -48,
+      "abs_det": 48,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^4 × 3"
+    },
+    {
+      "i": 102,
+      "p1": 569,
+      "p2": 571,
+      "p3": 577,
+      "p4": 587,
+      "matrix": [
+        [
+          569,
+          571
+        ],
+        [
+          577,
+          587
+        ]
+      ],
+      "det": 4536,
+      "abs_det": 4536,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^3 × 3^4 × 7"
+    },
+    {
+      "i": 103,
+      "p1": 571,
+      "p2": 577,
+      "p3": 587,
+      "p4": 593,
+      "matrix": [
+        [
+          571,
+          577
+        ],
+        [
+          587,
+          593
+        ]
+      ],
+      "det": -96,
+      "abs_det": 96,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^5 × 3"
+    },
+    {
+      "i": 104,
+      "p1": 577,
+      "p2": 587,
+      "p3": 593,
+      "p4": 599,
+      "matrix": [
+        [
+          577,
+          587
+        ],
+        [
+          593,
+          599
+        ]
+      ],
+      "det": -2468,
+      "abs_det": 2468,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 617"
+    },
+    {
+      "i": 105,
+      "p1": 587,
+      "p2": 593,
+      "p3": 599,
+      "p4": 601,
+      "matrix": [
+        [
+          587,
+          593
+        ],
+        [
+          599,
+          601
+        ]
+      ],
+      "det": -2420,
+      "abs_det": 2420,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 5 × 11^2"
+    },
+    {
+      "i": 106,
+      "p1": 593,
+      "p2": 599,
+      "p3": 601,
+      "p4": 607,
+      "matrix": [
+        [
+          593,
+          599
+        ],
+        [
+          601,
+          607
+        ]
+      ],
+      "det": -48,
+      "abs_det": 48,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^4 × 3"
+    },
+    {
+      "i": 107,
+      "p1": 599,
+      "p2": 601,
+      "p3": 607,
+      "p4": 613,
+      "matrix": [
+        [
+          599,
+          601
+        ],
+        [
+          607,
+          613
+        ]
+      ],
+      "det": 2380,
+      "abs_det": 2380,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2^2 × 5 × 7 × 17"
+    },
+    {
+      "i": 108,
+      "p1": 601,
+      "p2": 607,
+      "p3": 613,
+      "p4": 617,
+      "matrix": [
+        [
+          601,
+          607
+        ],
+        [
+          613,
+          617
+        ]
+      ],
+      "det": -1274,
+      "abs_det": 1274,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 7^2 × 13"
+    },
+    {
+      "i": 109,
+      "p1": 607,
+      "p2": 613,
+      "p3": 617,
+      "p4": 619,
+      "matrix": [
+        [
+          607,
+          613
+        ],
+        [
+          617,
+          619
+        ]
+      ],
+      "det": -2488,
+      "abs_det": 2488,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 311"
+    },
+    {
+      "i": 110,
+      "p1": 613,
+      "p2": 617,
+      "p3": 619,
+      "p4": 631,
+      "matrix": [
+        [
+          613,
+          617
+        ],
+        [
+          619,
+          631
+        ]
+      ],
+      "det": 4880,
+      "abs_det": 4880,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2^4 × 5 × 61"
+    },
+    {
+      "i": 111,
+      "p1": 617,
+      "p2": 619,
+      "p3": 631,
+      "p4": 641,
+      "matrix": [
+        [
+          617,
+          619
+        ],
+        [
+          631,
+          641
+        ]
+      ],
+      "det": 4908,
+      "abs_det": 4908,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2^2 × 3 × 409"
+    },
+    {
+      "i": 112,
+      "p1": 619,
+      "p2": 631,
+      "p3": 641,
+      "p4": 643,
+      "matrix": [
+        [
+          619,
+          631
+        ],
+        [
+          641,
+          643
+        ]
+      ],
+      "det": -6454,
+      "abs_det": 6454,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 7 × 461"
+    },
+    {
+      "i": 113,
+      "p1": 631,
+      "p2": 641,
+      "p3": 643,
+      "p4": 647,
+      "matrix": [
+        [
+          631,
+          641
+        ],
+        [
+          643,
+          647
+        ]
+      ],
+      "det": -3906,
+      "abs_det": 3906,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 3^2 × 7 × 31"
+    },
+    {
+      "i": 114,
+      "p1": 641,
+      "p2": 643,
+      "p3": 647,
+      "p4": 653,
+      "matrix": [
+        [
+          641,
+          643
+        ],
+        [
+          647,
+          653
+        ]
+      ],
+      "det": 2552,
+      "abs_det": 2552,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2^3 × 11 × 29"
+    },
+    {
+      "i": 115,
+      "p1": 643,
+      "p2": 647,
+      "p3": 653,
+      "p4": 659,
+      "matrix": [
+        [
+          643,
+          647
+        ],
+        [
+          653,
+          659
+        ]
+      ],
+      "det": 1246,
+      "abs_det": 1246,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2 × 7 × 89"
+    },
+    {
+      "i": 116,
+      "p1": 647,
+      "p2": 653,
+      "p3": 659,
+      "p4": 661,
+      "matrix": [
+        [
+          647,
+          653
+        ],
+        [
+          659,
+          661
+        ]
+      ],
+      "det": -2660,
+      "abs_det": 2660,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 5 × 7 × 19"
+    },
+    {
+      "i": 117,
+      "p1": 653,
+      "p2": 659,
+      "p3": 661,
+      "p4": 673,
+      "matrix": [
+        [
+          653,
+          659
+        ],
+        [
+          661,
+          673
+        ]
+      ],
+      "det": 3870,
+      "abs_det": 3870,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2 × 3^2 × 5 × 43"
+    },
+    {
+      "i": 118,
+      "p1": 659,
+      "p2": 661,
+      "p3": 673,
+      "p4": 677,
+      "matrix": [
+        [
+          659,
+          661
+        ],
+        [
+          673,
+          677
+        ]
+      ],
+      "det": 1290,
+      "abs_det": 1290,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "POS"
+      ],
+      "factors": "2 × 3 × 5 × 43"
+    },
+    {
+      "i": 119,
+      "p1": 661,
+      "p2": 673,
+      "p3": 677,
+      "p4": 683,
+      "matrix": [
+        [
+          661,
+          673
+        ],
+        [
+          677,
+          683
+        ]
+      ],
+      "det": -4158,
+      "abs_det": 4158,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 3^3 × 7 × 11"
+    },
+    {
+      "i": 120,
+      "p1": 673,
+      "p2": 677,
+      "p3": 683,
+      "p4": 691,
+      "matrix": [
+        [
+          673,
+          677
+        ],
+        [
+          683,
+          691
+        ]
+      ],
+      "det": 2652,
+      "abs_det": 2652,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2^2 × 3 × 13 × 17"
+    },
+    {
+      "i": 121,
+      "p1": 677,
+      "p2": 683,
+      "p3": 691,
+      "p4": 701,
+      "matrix": [
+        [
+          677,
+          683
+        ],
+        [
+          691,
+          701
+        ]
+      ],
+      "det": 2624,
+      "abs_det": 2624,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2^6 × 41"
+    },
+    {
+      "i": 122,
+      "p1": 683,
+      "p2": 691,
+      "p3": 701,
+      "p4": 709,
+      "matrix": [
+        [
+          683,
+          691
+        ],
+        [
+          701,
+          709
+        ]
+      ],
+      "det": -144,
+      "abs_det": 144,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2^4 × 3^2"
+    },
+    {
+      "i": 123,
+      "p1": 691,
+      "p2": 701,
+      "p3": 709,
+      "p4": 719,
+      "matrix": [
+        [
+          691,
+          701
+        ],
+        [
+          709,
+          719
+        ]
+      ],
+      "det": -180,
+      "abs_det": 180,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 3^2 × 5"
+    },
+    {
+      "i": 124,
+      "p1": 701,
+      "p2": 709,
+      "p3": 719,
+      "p4": 727,
+      "matrix": [
+        [
+          701,
+          709
+        ],
+        [
+          719,
+          727
+        ]
+      ],
+      "det": -144,
+      "abs_det": 144,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^4 × 3^2"
+    },
+    {
+      "i": 125,
+      "p1": 709,
+      "p2": 719,
+      "p3": 727,
+      "p4": 733,
+      "matrix": [
+        [
+          709,
+          719
+        ],
+        [
+          727,
+          733
+        ]
+      ],
+      "det": -3016,
+      "abs_det": 3016,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^3 × 13 × 29"
+    },
+    {
+      "i": 126,
+      "p1": 719,
+      "p2": 727,
+      "p3": 733,
+      "p4": 739,
+      "matrix": [
+        [
+          719,
+          727
+        ],
+        [
+          733,
+          739
+        ]
+      ],
+      "det": -1550,
+      "abs_det": 1550,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 5^2 × 31"
+    },
+    {
+      "i": 127,
+      "p1": 727,
+      "p2": 733,
+      "p3": 739,
+      "p4": 743,
+      "matrix": [
+        [
+          727,
+          733
+        ],
+        [
+          739,
+          743
+        ]
+      ],
+      "det": -1526,
+      "abs_det": 1526,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 7 × 109"
+    },
+    {
+      "i": 128,
+      "p1": 733,
+      "p2": 739,
+      "p3": 743,
+      "p4": 751,
+      "matrix": [
+        [
+          733,
+          739
+        ],
+        [
+          743,
+          751
+        ]
+      ],
+      "det": 1406,
+      "abs_det": 1406,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2 × 19 × 37"
+    },
+    {
+      "i": 129,
+      "p1": 739,
+      "p2": 743,
+      "p3": 751,
+      "p4": 757,
+      "matrix": [
+        [
+          739,
+          743
+        ],
+        [
+          751,
+          757
+        ]
+      ],
+      "det": 1430,
+      "abs_det": 1430,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2 × 5 × 11 × 13"
+    },
+    {
+      "i": 130,
+      "p1": 743,
+      "p2": 751,
+      "p3": 757,
+      "p4": 761,
+      "matrix": [
+        [
+          743,
+          751
+        ],
+        [
+          757,
+          761
+        ]
+      ],
+      "det": -3084,
+      "abs_det": 3084,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 3 × 257"
+    },
+    {
+      "i": 131,
+      "p1": 751,
+      "p2": 757,
+      "p3": 761,
+      "p4": 769,
+      "matrix": [
+        [
+          751,
+          757
+        ],
+        [
+          761,
+          769
+        ]
+      ],
+      "det": 1442,
+      "abs_det": 1442,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "POS"
+      ],
+      "factors": "2 × 7 × 103"
+    },
+    {
+      "i": 132,
+      "p1": 757,
+      "p2": 761,
+      "p3": 769,
+      "p4": 773,
+      "matrix": [
+        [
+          757,
+          761
+        ],
+        [
+          769,
+          773
+        ]
+      ],
+      "det": -48,
+      "abs_det": 48,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "POS",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2^4 × 3"
+    },
+    {
+      "i": 133,
+      "p1": 761,
+      "p2": 769,
+      "p3": 773,
+      "p4": 787,
+      "matrix": [
+        [
+          761,
+          769
+        ],
+        [
+          773,
+          787
+        ]
+      ],
+      "det": 4470,
+      "abs_det": 4470,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2 × 3 × 5 × 149"
+    },
+    {
+      "i": 134,
+      "p1": 769,
+      "p2": 773,
+      "p3": 787,
+      "p4": 797,
+      "matrix": [
+        [
+          769,
+          773
+        ],
+        [
+          787,
+          797
+        ]
+      ],
+      "det": 4542,
+      "abs_det": 4542,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2 × 3 × 757"
+    },
+    {
+      "i": 135,
+      "p1": 773,
+      "p2": 787,
+      "p3": 797,
+      "p4": 809,
+      "matrix": [
+        [
+          773,
+          787
+        ],
+        [
+          797,
+          809
+        ]
+      ],
+      "det": -1882,
+      "abs_det": 1882,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 941"
+    },
+    {
+      "i": 136,
+      "p1": 787,
+      "p2": 797,
+      "p3": 809,
+      "p4": 811,
+      "matrix": [
+        [
+          787,
+          797
+        ],
+        [
+          809,
+          811
+        ]
+      ],
+      "det": -6516,
+      "abs_det": 6516,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 3^2 × 181"
+    },
+    {
+      "i": 137,
+      "p1": 797,
+      "p2": 809,
+      "p3": 811,
+      "p4": 821,
+      "matrix": [
+        [
+          797,
+          809
+        ],
+        [
+          811,
+          821
+        ]
+      ],
+      "det": -1762,
+      "abs_det": 1762,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 881"
+    },
+    {
+      "i": 138,
+      "p1": 809,
+      "p2": 811,
+      "p3": 821,
+      "p4": 823,
+      "matrix": [
+        [
+          809,
+          811
+        ],
+        [
+          821,
+          823
+        ]
+      ],
+      "det": -24,
+      "abs_det": 24,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 3"
+    },
+    {
+      "i": 139,
+      "p1": 811,
+      "p2": 821,
+      "p3": 823,
+      "p4": 827,
+      "matrix": [
+        [
+          811,
+          821
+        ],
+        [
+          823,
+          827
+        ]
+      ],
+      "det": -4986,
+      "abs_det": 4986,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 3^2 × 277"
+    },
+    {
+      "i": 140,
+      "p1": 821,
+      "p2": 823,
+      "p3": 827,
+      "p4": 829,
+      "matrix": [
+        [
+          821,
+          823
+        ],
+        [
+          827,
+          829
+        ]
+      ],
+      "det": -12,
+      "abs_det": 12,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 3"
+    },
+    {
+      "i": 141,
+      "p1": 823,
+      "p2": 827,
+      "p3": 829,
+      "p4": 839,
+      "matrix": [
+        [
+          823,
+          827
+        ],
+        [
+          829,
+          839
+        ]
+      ],
+      "det": 4914,
+      "abs_det": 4914,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2 × 3^3 × 7 × 13"
+    },
+    {
+      "i": 142,
+      "p1": 827,
+      "p2": 829,
+      "p3": 839,
+      "p4": 853,
+      "matrix": [
+        [
+          827,
+          829
+        ],
+        [
+          839,
+          853
+        ]
+      ],
+      "det": 9900,
+      "abs_det": 9900,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2^2 × 3^2 × 5^2 × 11"
+    },
+    {
+      "i": 143,
+      "p1": 829,
+      "p2": 839,
+      "p3": 853,
+      "p4": 857,
+      "matrix": [
+        [
+          829,
+          839
+        ],
+        [
+          853,
+          857
+        ]
+      ],
+      "det": -5214,
+      "abs_det": 5214,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 3 × 11 × 79"
+    },
+    {
+      "i": 144,
+      "p1": 839,
+      "p2": 853,
+      "p3": 857,
+      "p4": 859,
+      "matrix": [
+        [
+          839,
+          853
+        ],
+        [
+          857,
+          859
+        ]
+      ],
+      "det": -10320,
+      "abs_det": 10320,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^4 × 3 × 5 × 43"
+    },
+    {
+      "i": 145,
+      "p1": 853,
+      "p2": 857,
+      "p3": 859,
+      "p4": 863,
+      "matrix": [
+        [
+          853,
+          857
+        ],
+        [
+          859,
+          863
+        ]
+      ],
+      "det": -24,
+      "abs_det": 24,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 3"
+    },
+    {
+      "i": 146,
+      "p1": 857,
+      "p2": 859,
+      "p3": 863,
+      "p4": 877,
+      "matrix": [
+        [
+          857,
+          859
+        ],
+        [
+          863,
+          877
+        ]
+      ],
+      "det": 10272,
+      "abs_det": 10272,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2^5 × 3 × 107"
+    },
+    {
+      "i": 147,
+      "p1": 859,
+      "p2": 863,
+      "p3": 877,
+      "p4": 881,
+      "matrix": [
+        [
+          859,
+          863
+        ],
+        [
+          877,
+          881
+        ]
+      ],
+      "det": -72,
+      "abs_det": 72,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2^3 × 3^2"
+    },
+    {
+      "i": 148,
+      "p1": 863,
+      "p2": 877,
+      "p3": 881,
+      "p4": 883,
+      "matrix": [
+        [
+          863,
+          877
+        ],
+        [
+          881,
+          883
+        ]
+      ],
+      "det": -10608,
+      "abs_det": 10608,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^4 × 3 × 13 × 17"
+    },
+    {
+      "i": 149,
+      "p1": 877,
+      "p2": 881,
+      "p3": 883,
+      "p4": 887,
+      "matrix": [
+        [
+          877,
+          881
+        ],
+        [
+          883,
+          887
+        ]
+      ],
+      "det": -24,
+      "abs_det": 24,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 3"
+    },
+    {
+      "i": 150,
+      "p1": 881,
+      "p2": 883,
+      "p3": 887,
+      "p4": 907,
+      "matrix": [
+        [
+          881,
+          883
+        ],
+        [
+          887,
+          907
+        ]
+      ],
+      "det": 15846,
+      "abs_det": 15846,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2 × 3 × 19 × 139"
+    },
+    {
+      "i": 151,
+      "p1": 883,
+      "p2": 887,
+      "p3": 907,
+      "p4": 911,
+      "matrix": [
+        [
+          883,
+          887
+        ],
+        [
+          907,
+          911
+        ]
+      ],
+      "det": -96,
+      "abs_det": 96,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^5 × 3"
+    },
+    {
+      "i": 152,
+      "p1": 887,
+      "p2": 907,
+      "p3": 911,
+      "p4": 919,
+      "matrix": [
+        [
+          887,
+          907
+        ],
+        [
+          911,
+          919
+        ]
+      ],
+      "det": -11124,
+      "abs_det": 11124,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 3^3 × 103"
+    },
+    {
+      "i": 153,
+      "p1": 907,
+      "p2": 911,
+      "p3": 919,
+      "p4": 929,
+      "matrix": [
+        [
+          907,
+          911
+        ],
+        [
+          919,
+          929
+        ]
+      ],
+      "det": 5394,
+      "abs_det": 5394,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2 × 3 × 29 × 31"
+    },
+    {
+      "i": 154,
+      "p1": 911,
+      "p2": 919,
+      "p3": 929,
+      "p4": 937,
+      "matrix": [
+        [
+          911,
+          919
+        ],
+        [
+          929,
+          937
+        ]
+      ],
+      "det": -144,
+      "abs_det": 144,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2^4 × 3^2"
+    },
+    {
+      "i": 155,
+      "p1": 919,
+      "p2": 929,
+      "p3": 937,
+      "p4": 941,
+      "matrix": [
+        [
+          919,
+          929
+        ],
+        [
+          937,
+          941
+        ]
+      ],
+      "det": -5694,
+      "abs_det": 5694,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 3 × 13 × 73"
+    },
+    {
+      "i": 156,
+      "p1": 929,
+      "p2": 937,
+      "p3": 941,
+      "p4": 947,
+      "matrix": [
+        [
+          929,
+          937
+        ],
+        [
+          941,
+          947
+        ]
+      ],
+      "det": -1954,
+      "abs_det": 1954,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 977"
+    },
+    {
+      "i": 157,
+      "p1": 937,
+      "p2": 941,
+      "p3": 947,
+      "p4": 953,
+      "matrix": [
+        [
+          937,
+          941
+        ],
+        [
+          947,
+          953
+        ]
+      ],
+      "det": 1834,
+      "abs_det": 1834,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2 × 7 × 131"
+    },
+    {
+      "i": 158,
+      "p1": 941,
+      "p2": 947,
+      "p3": 953,
+      "p4": 967,
+      "matrix": [
+        [
+          941,
+          947
+        ],
+        [
+          953,
+          967
+        ]
+      ],
+      "det": 7456,
+      "abs_det": 7456,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^5 × 233"
+    },
+    {
+      "i": 159,
+      "p1": 947,
+      "p2": 953,
+      "p3": 967,
+      "p4": 971,
+      "matrix": [
+        [
+          947,
+          953
+        ],
+        [
+          967,
+          971
+        ]
+      ],
+      "det": -2014,
+      "abs_det": 2014,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 19 × 53"
+    },
+    {
+      "i": 160,
+      "p1": 953,
+      "p2": 967,
+      "p3": 971,
+      "p4": 977,
+      "matrix": [
+        [
+          953,
+          967
+        ],
+        [
+          971,
+          977
+        ]
+      ],
+      "det": -7876,
+      "abs_det": 7876,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 11 × 179"
+    },
+    {
+      "i": 161,
+      "p1": 967,
+      "p2": 971,
+      "p3": 977,
+      "p4": 983,
+      "matrix": [
+        [
+          967,
+          971
+        ],
+        [
+          977,
+          983
+        ]
+      ],
+      "det": 1894,
+      "abs_det": 1894,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2 × 947"
+    },
+    {
+      "i": 162,
+      "p1": 971,
+      "p2": 977,
+      "p3": 983,
+      "p4": 991,
+      "matrix": [
+        [
+          971,
+          977
+        ],
+        [
+          983,
+          991
+        ]
+      ],
+      "det": 1870,
+      "abs_det": 1870,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2 × 5 × 11 × 17"
+    },
+    {
+      "i": 163,
+      "p1": 977,
+      "p2": 983,
+      "p3": 991,
+      "p4": 997,
+      "matrix": [
+        [
+          977,
+          983
+        ],
+        [
+          991,
+          997
+        ]
+      ],
+      "det": -84,
+      "abs_det": 84,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 3 × 7"
+    },
+    {
+      "i": 164,
+      "p1": 983,
+      "p2": 991,
+      "p3": 997,
+      "p4": 1009,
+      "matrix": [
+        [
+          983,
+          991
+        ],
+        [
+          997,
+          1009
+        ]
+      ],
+      "det": 3820,
+      "abs_det": 3820,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2^2 × 5 × 191"
+    },
+    {
+      "i": 165,
+      "p1": 991,
+      "p2": 997,
+      "p3": 1009,
+      "p4": 1013,
+      "matrix": [
+        [
+          991,
+          997
+        ],
+        [
+          1009,
+          1013
+        ]
+      ],
+      "det": -2090,
+      "abs_det": 2090,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 5 × 11 × 19"
+    },
+    {
+      "i": 166,
+      "p1": 997,
+      "p2": 1009,
+      "p3": 1013,
+      "p4": 1019,
+      "matrix": [
+        [
+          997,
+          1009
+        ],
+        [
+          1013,
+          1019
+        ]
+      ],
+      "det": -6174,
+      "abs_det": 6174,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 3^2 × 7^3"
+    },
+    {
+      "i": 167,
+      "p1": 1009,
+      "p2": 1013,
+      "p3": 1019,
+      "p4": 1021,
+      "matrix": [
+        [
+          1009,
+          1013
+        ],
+        [
+          1019,
+          1021
+        ]
+      ],
+      "det": -2058,
+      "abs_det": 2058,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 3 × 7^3"
+    },
+    {
+      "i": 168,
+      "p1": 1013,
+      "p2": 1019,
+      "p3": 1021,
+      "p4": 1031,
+      "matrix": [
+        [
+          1013,
+          1019
+        ],
+        [
+          1021,
+          1031
+        ]
+      ],
+      "det": 4004,
+      "abs_det": 4004,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^2 × 7 × 11 × 13"
+    },
+    {
+      "i": 169,
+      "p1": 1019,
+      "p2": 1021,
+      "p3": 1031,
+      "p4": 1033,
+      "matrix": [
+        [
+          1019,
+          1021
+        ],
+        [
+          1031,
+          1033
+        ]
+      ],
+      "det": -24,
+      "abs_det": 24,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^3 × 3"
+    },
+    {
+      "i": 170,
+      "p1": 1021,
+      "p2": 1031,
+      "p3": 1033,
+      "p4": 1039,
+      "matrix": [
+        [
+          1021,
+          1031
+        ],
+        [
+          1033,
+          1039
+        ]
+      ],
+      "det": -4204,
+      "abs_det": 4204,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 1051"
+    },
+    {
+      "i": 171,
+      "p1": 1031,
+      "p2": 1033,
+      "p3": 1039,
+      "p4": 1049,
+      "matrix": [
+        [
+          1031,
+          1033
+        ],
+        [
+          1039,
+          1049
+        ]
+      ],
+      "det": 8232,
+      "abs_det": 8232,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2^3 × 3 × 7^3"
+    },
+    {
+      "i": 172,
+      "p1": 1033,
+      "p2": 1039,
+      "p3": 1049,
+      "p4": 1051,
+      "matrix": [
+        [
+          1033,
+          1039
+        ],
+        [
+          1049,
+          1051
+        ]
+      ],
+      "det": -4228,
+      "abs_det": 4228,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 7 × 151"
+    },
+    {
+      "i": 173,
+      "p1": 1039,
+      "p2": 1049,
+      "p3": 1051,
+      "p4": 1061,
+      "matrix": [
+        [
+          1039,
+          1049
+        ],
+        [
+          1051,
+          1061
+        ]
+      ],
+      "det": -120,
+      "abs_det": 120,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^3 × 3 × 5"
+    },
+    {
+      "i": 174,
+      "p1": 1049,
+      "p2": 1051,
+      "p3": 1061,
+      "p4": 1063,
+      "matrix": [
+        [
+          1049,
+          1051
+        ],
+        [
+          1061,
+          1063
+        ]
+      ],
+      "det": -24,
+      "abs_det": 24,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 3"
+    },
+    {
+      "i": 175,
+      "p1": 1051,
+      "p2": 1061,
+      "p3": 1063,
+      "p4": 1069,
+      "matrix": [
+        [
+          1051,
+          1061
+        ],
+        [
+          1063,
+          1069
+        ]
+      ],
+      "det": -4324,
+      "abs_det": 4324,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 23 × 47"
+    },
+    {
+      "i": 176,
+      "p1": 1061,
+      "p2": 1063,
+      "p3": 1069,
+      "p4": 1087,
+      "matrix": [
+        [
+          1061,
+          1063
+        ],
+        [
+          1069,
+          1087
+        ]
+      ],
+      "det": 16960,
+      "abs_det": 16960,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^6 × 5 × 53"
+    },
+    {
+      "i": 177,
+      "p1": 1063,
+      "p2": 1069,
+      "p3": 1087,
+      "p4": 1091,
+      "matrix": [
+        [
+          1063,
+          1069
+        ],
+        [
+          1087,
+          1091
+        ]
+      ],
+      "det": -2270,
+      "abs_det": 2270,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 5 × 227"
+    },
+    {
+      "i": 178,
+      "p1": 1069,
+      "p2": 1087,
+      "p3": 1091,
+      "p4": 1093,
+      "matrix": [
+        [
+          1069,
+          1087
+        ],
+        [
+          1091,
+          1093
+        ]
+      ],
+      "det": -17500,
+      "abs_det": 17500,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 5^4 × 7"
+    },
+    {
+      "i": 179,
+      "p1": 1087,
+      "p2": 1091,
+      "p3": 1093,
+      "p4": 1097,
+      "matrix": [
+        [
+          1087,
+          1091
+        ],
+        [
+          1093,
+          1097
+        ]
+      ],
+      "det": -24,
+      "abs_det": 24,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2^3 × 3"
+    },
+    {
+      "i": 180,
+      "p1": 1091,
+      "p2": 1093,
+      "p3": 1097,
+      "p4": 1103,
+      "matrix": [
+        [
+          1091,
+          1093
+        ],
+        [
+          1097,
+          1103
+        ]
+      ],
+      "det": 4352,
+      "abs_det": 4352,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^8 × 17"
+    },
+    {
+      "i": 181,
+      "p1": 1093,
+      "p2": 1097,
+      "p3": 1103,
+      "p4": 1109,
+      "matrix": [
+        [
+          1093,
+          1097
+        ],
+        [
+          1103,
+          1109
+        ]
+      ],
+      "det": 2146,
+      "abs_det": 2146,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2 × 29 × 37"
+    },
+    {
+      "i": 182,
+      "p1": 1097,
+      "p2": 1103,
+      "p3": 1109,
+      "p4": 1117,
+      "matrix": [
+        [
+          1097,
+          1103
+        ],
+        [
+          1109,
+          1117
+        ]
+      ],
+      "det": 2122,
+      "abs_det": 2122,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2 × 1061"
+    },
+    {
+      "i": 183,
+      "p1": 1103,
+      "p2": 1109,
+      "p3": 1117,
+      "p4": 1123,
+      "matrix": [
+        [
+          1103,
+          1109
+        ],
+        [
+          1117,
+          1123
+        ]
+      ],
+      "det": -84,
+      "abs_det": 84,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 3 × 7"
+    },
+    {
+      "i": 184,
+      "p1": 1109,
+      "p2": 1117,
+      "p3": 1123,
+      "p4": 1129,
+      "matrix": [
+        [
+          1109,
+          1117
+        ],
+        [
+          1123,
+          1129
+        ]
+      ],
+      "det": -2330,
+      "abs_det": 2330,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 5 × 233"
+    },
+    {
+      "i": 185,
+      "p1": 1117,
+      "p2": 1123,
+      "p3": 1129,
+      "p4": 1151,
+      "matrix": [
+        [
+          1117,
+          1123
+        ],
+        [
+          1129,
+          1151
+        ]
+      ],
+      "det": 17800,
+      "abs_det": 17800,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^3 × 5^2 × 89"
+    },
+    {
+      "i": 186,
+      "p1": 1123,
+      "p2": 1129,
+      "p3": 1151,
+      "p4": 1153,
+      "matrix": [
+        [
+          1123,
+          1129
+        ],
+        [
+          1151,
+          1153
+        ]
+      ],
+      "det": -4660,
+      "abs_det": 4660,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 5 × 233"
+    },
+    {
+      "i": 187,
+      "p1": 1129,
+      "p2": 1151,
+      "p3": 1153,
+      "p4": 1163,
+      "matrix": [
+        [
+          1129,
+          1151
+        ],
+        [
+          1153,
+          1163
+        ]
+      ],
+      "det": -14076,
+      "abs_det": 14076,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 3^2 × 17 × 23"
+    },
+    {
+      "i": 188,
+      "p1": 1151,
+      "p2": 1153,
+      "p3": 1163,
+      "p4": 1171,
+      "matrix": [
+        [
+          1151,
+          1153
+        ],
+        [
+          1163,
+          1171
+        ]
+      ],
+      "det": 6882,
+      "abs_det": 6882,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2 × 3 × 31 × 37"
+    },
+    {
+      "i": 189,
+      "p1": 1153,
+      "p2": 1163,
+      "p3": 1171,
+      "p4": 1181,
+      "matrix": [
+        [
+          1153,
+          1163
+        ],
+        [
+          1171,
+          1181
+        ]
+      ],
+      "det": -180,
+      "abs_det": 180,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 3^2 × 5"
+    },
+    {
+      "i": 190,
+      "p1": 1163,
+      "p2": 1171,
+      "p3": 1181,
+      "p4": 1187,
+      "matrix": [
+        [
+          1163,
+          1171
+        ],
+        [
+          1181,
+          1187
+        ]
+      ],
+      "det": -2470,
+      "abs_det": 2470,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 5 × 13 × 19"
+    },
+    {
+      "i": 191,
+      "p1": 1171,
+      "p2": 1181,
+      "p3": 1187,
+      "p4": 1193,
+      "matrix": [
+        [
+          1171,
+          1181
+        ],
+        [
+          1187,
+          1193
+        ]
+      ],
+      "det": -4844,
+      "abs_det": 4844,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 7 × 173"
+    },
+    {
+      "i": 192,
+      "p1": 1181,
+      "p2": 1187,
+      "p3": 1193,
+      "p4": 1201,
+      "matrix": [
+        [
+          1181,
+          1187
+        ],
+        [
+          1193,
+          1201
+        ]
+      ],
+      "det": 2290,
+      "abs_det": 2290,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2 × 5 × 229"
+    },
+    {
+      "i": 193,
+      "p1": 1187,
+      "p2": 1193,
+      "p3": 1201,
+      "p4": 1213,
+      "matrix": [
+        [
+          1187,
+          1193
+        ],
+        [
+          1201,
+          1213
+        ]
+      ],
+      "det": 7038,
+      "abs_det": 7038,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "POS"
+      ],
+      "factors": "2 × 3^2 × 17 × 23"
+    },
+    {
+      "i": 194,
+      "p1": 1193,
+      "p2": 1201,
+      "p3": 1213,
+      "p4": 1217,
+      "matrix": [
+        [
+          1193,
+          1201
+        ],
+        [
+          1213,
+          1217
+        ]
+      ],
+      "det": -4932,
+      "abs_det": 4932,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "POS",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 3^2 × 137"
+    },
+    {
+      "i": 195,
+      "p1": 1201,
+      "p2": 1213,
+      "p3": 1217,
+      "p4": 1223,
+      "matrix": [
+        [
+          1201,
+          1213
+        ],
+        [
+          1217,
+          1223
+        ]
+      ],
+      "det": -7398,
+      "abs_det": 7398,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 3^3 × 137"
+    },
+    {
+      "i": 196,
+      "p1": 1213,
+      "p2": 1217,
+      "p3": 1223,
+      "p4": 1229,
+      "matrix": [
+        [
+          1213,
+          1217
+        ],
+        [
+          1223,
+          1229
+        ]
+      ],
+      "det": 2386,
+      "abs_det": 2386,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2 × 1193"
+    },
+    {
+      "i": 197,
+      "p1": 1217,
+      "p2": 1223,
+      "p3": 1229,
+      "p4": 1231,
+      "matrix": [
+        [
+          1217,
+          1223
+        ],
+        [
+          1229,
+          1231
+        ]
+      ],
+      "det": -4940,
+      "abs_det": 4940,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 5 × 13 × 19"
+    },
+    {
+      "i": 198,
+      "p1": 1223,
+      "p2": 1229,
+      "p3": 1231,
+      "p4": 1237,
+      "matrix": [
+        [
+          1223,
+          1229
+        ],
+        [
+          1231,
+          1237
+        ]
+      ],
+      "det": -48,
+      "abs_det": 48,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^4 × 3"
+    },
+    {
+      "i": 199,
+      "p1": 1229,
+      "p2": 1231,
+      "p3": 1237,
+      "p4": 1249,
+      "matrix": [
+        [
+          1229,
+          1231
+        ],
+        [
+          1237,
+          1249
+        ]
+      ],
+      "det": 12274,
+      "abs_det": 12274,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2 × 17 × 19^2"
+    },
+    {
+      "i": 200,
+      "p1": 1231,
+      "p2": 1237,
+      "p3": 1249,
+      "p4": 1259,
+      "matrix": [
+        [
+          1231,
+          1237
+        ],
+        [
+          1249,
+          1259
+        ]
+      ],
+      "det": 4816,
+      "abs_det": 4816,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^4 × 7 × 43"
+    },
+    {
+      "i": 201,
+      "p1": 1237,
+      "p2": 1249,
+      "p3": 1259,
+      "p4": 1277,
+      "matrix": [
+        [
+          1237,
+          1249
+        ],
+        [
+          1259,
+          1277
+        ]
+      ],
+      "det": 7158,
+      "abs_det": 7158,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2 × 3 × 1193"
+    },
+    {
+      "i": 202,
+      "p1": 1249,
+      "p2": 1259,
+      "p3": 1277,
+      "p4": 1279,
+      "matrix": [
+        [
+          1249,
+          1259
+        ],
+        [
+          1277,
+          1279
+        ]
+      ],
+      "det": -10272,
+      "abs_det": 10272,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^5 × 3 × 107"
+    },
+    {
+      "i": 203,
+      "p1": 1259,
+      "p2": 1277,
+      "p3": 1279,
+      "p4": 1283,
+      "matrix": [
+        [
+          1259,
+          1277
+        ],
+        [
+          1279,
+          1283
+        ]
+      ],
+      "det": -17986,
+      "abs_det": 17986,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 17 × 23^2"
+    },
+    {
+      "i": 204,
+      "p1": 1277,
+      "p2": 1279,
+      "p3": 1283,
+      "p4": 1289,
+      "matrix": [
+        [
+          1277,
+          1279
+        ],
+        [
+          1283,
+          1289
+        ]
+      ],
+      "det": 5096,
+      "abs_det": 5096,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2^3 × 7^2 × 13"
+    },
+    {
+      "i": 205,
+      "p1": 1279,
+      "p2": 1283,
+      "p3": 1289,
+      "p4": 1291,
+      "matrix": [
+        [
+          1279,
+          1283
+        ],
+        [
+          1289,
+          1291
+        ]
+      ],
+      "det": -2598,
+      "abs_det": 2598,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 3 × 433"
+    },
+    {
+      "i": 206,
+      "p1": 1283,
+      "p2": 1289,
+      "p3": 1291,
+      "p4": 1297,
+      "matrix": [
+        [
+          1283,
+          1289
+        ],
+        [
+          1291,
+          1297
+        ]
+      ],
+      "det": -48,
+      "abs_det": 48,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^4 × 3"
+    },
+    {
+      "i": 207,
+      "p1": 1289,
+      "p2": 1291,
+      "p3": 1297,
+      "p4": 1301,
+      "matrix": [
+        [
+          1289,
+          1291
+        ],
+        [
+          1297,
+          1301
+        ]
+      ],
+      "det": 2562,
+      "abs_det": 2562,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2 × 3 × 7 × 61"
+    },
+    {
+      "i": 208,
+      "p1": 1291,
+      "p2": 1297,
+      "p3": 1301,
+      "p4": 1303,
+      "matrix": [
+        [
+          1291,
+          1297
+        ],
+        [
+          1301,
+          1303
+        ]
+      ],
+      "det": -5224,
+      "abs_det": 5224,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 653"
+    },
+    {
+      "i": 209,
+      "p1": 1297,
+      "p2": 1301,
+      "p3": 1303,
+      "p4": 1307,
+      "matrix": [
+        [
+          1297,
+          1301
+        ],
+        [
+          1303,
+          1307
+        ]
+      ],
+      "det": -24,
+      "abs_det": 24,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 3"
+    },
+    {
+      "i": 210,
+      "p1": 1301,
+      "p2": 1303,
+      "p3": 1307,
+      "p4": 1319,
+      "matrix": [
+        [
+          1301,
+          1303
+        ],
+        [
+          1307,
+          1319
+        ]
+      ],
+      "det": 12998,
+      "abs_det": 12998,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2 × 67 × 97"
+    },
+    {
+      "i": 211,
+      "p1": 1303,
+      "p2": 1307,
+      "p3": 1319,
+      "p4": 1321,
+      "matrix": [
+        [
+          1303,
+          1307
+        ],
+        [
+          1319,
+          1321
+        ]
+      ],
+      "det": -2670,
+      "abs_det": 2670,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 3 × 5 × 89"
+    },
+    {
+      "i": 212,
+      "p1": 1307,
+      "p2": 1319,
+      "p3": 1321,
+      "p4": 1327,
+      "matrix": [
+        [
+          1307,
+          1319
+        ],
+        [
+          1321,
+          1327
+        ]
+      ],
+      "det": -8010,
+      "abs_det": 8010,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 3^2 × 5 × 89"
+    },
+    {
+      "i": 213,
+      "p1": 1319,
+      "p2": 1321,
+      "p3": 1327,
+      "p4": 1361,
+      "matrix": [
+        [
+          1319,
+          1321
+        ],
+        [
+          1327,
+          1361
+        ]
+      ],
+      "det": 42192,
+      "abs_det": 42192,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2^4 × 3^2 × 293"
+    },
+    {
+      "i": 214,
+      "p1": 1321,
+      "p2": 1327,
+      "p3": 1361,
+      "p4": 1367,
+      "matrix": [
+        [
+          1321,
+          1327
+        ],
+        [
+          1361,
+          1367
+        ]
+      ],
+      "det": -240,
+      "abs_det": 240,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^4 × 3 × 5"
+    },
+    {
+      "i": 215,
+      "p1": 1327,
+      "p2": 1361,
+      "p3": 1367,
+      "p4": 1373,
+      "matrix": [
+        [
+          1327,
+          1361
+        ],
+        [
+          1367,
+          1373
+        ]
+      ],
+      "det": -38516,
+      "abs_det": 38516,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 9629"
+    },
+    {
+      "i": 216,
+      "p1": 1361,
+      "p2": 1367,
+      "p3": 1373,
+      "p4": 1381,
+      "matrix": [
+        [
+          1361,
+          1367
+        ],
+        [
+          1373,
+          1381
+        ]
+      ],
+      "det": 2650,
+      "abs_det": 2650,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2 × 5^2 × 53"
+    },
+    {
+      "i": 217,
+      "p1": 1367,
+      "p2": 1373,
+      "p3": 1381,
+      "p4": 1399,
+      "matrix": [
+        [
+          1367,
+          1373
+        ],
+        [
+          1381,
+          1399
+        ]
+      ],
+      "det": 16320,
+      "abs_det": 16320,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^6 × 3 × 5 × 17"
+    },
+    {
+      "i": 218,
+      "p1": 1373,
+      "p2": 1381,
+      "p3": 1399,
+      "p4": 1409,
+      "matrix": [
+        [
+          1373,
+          1381
+        ],
+        [
+          1399,
+          1409
+        ]
+      ],
+      "det": 2538,
+      "abs_det": 2538,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2 × 3^3 × 47"
+    },
+    {
+      "i": 219,
+      "p1": 1381,
+      "p2": 1399,
+      "p3": 1409,
+      "p4": 1423,
+      "matrix": [
+        [
+          1381,
+          1399
+        ],
+        [
+          1409,
+          1423
+        ]
+      ],
+      "det": -6028,
+      "abs_det": 6028,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 11 × 137"
+    },
+    {
+      "i": 220,
+      "p1": 1399,
+      "p2": 1409,
+      "p3": 1423,
+      "p4": 1427,
+      "matrix": [
+        [
+          1399,
+          1409
+        ],
+        [
+          1423,
+          1427
+        ]
+      ],
+      "det": -8634,
+      "abs_det": 8634,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 3 × 1439"
+    },
+    {
+      "i": 221,
+      "p1": 1409,
+      "p2": 1423,
+      "p3": 1427,
+      "p4": 1429,
+      "matrix": [
+        [
+          1409,
+          1423
+        ],
+        [
+          1427,
+          1429
+        ]
+      ],
+      "det": -17160,
+      "abs_det": 17160,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^3 × 3 × 5 × 11 × 13"
+    },
+    {
+      "i": 222,
+      "p1": 1423,
+      "p2": 1427,
+      "p3": 1429,
+      "p4": 1433,
+      "matrix": [
+        [
+          1423,
+          1427
+        ],
+        [
+          1429,
+          1433
+        ]
+      ],
+      "det": -24,
+      "abs_det": 24,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2^3 × 3"
+    },
+    {
+      "i": 223,
+      "p1": 1427,
+      "p2": 1429,
+      "p3": 1433,
+      "p4": 1439,
+      "matrix": [
+        [
+          1427,
+          1429
+        ],
+        [
+          1433,
+          1439
+        ]
+      ],
+      "det": 5696,
+      "abs_det": 5696,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^6 × 89"
+    },
+    {
+      "i": 224,
+      "p1": 1429,
+      "p2": 1433,
+      "p3": 1439,
+      "p4": 1447,
+      "matrix": [
+        [
+          1429,
+          1433
+        ],
+        [
+          1439,
+          1447
+        ]
+      ],
+      "det": 5676,
+      "abs_det": 5676,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2^2 × 3 × 11 × 43"
+    },
+    {
+      "i": 225,
+      "p1": 1433,
+      "p2": 1439,
+      "p3": 1447,
+      "p4": 1451,
+      "matrix": [
+        [
+          1433,
+          1439
+        ],
+        [
+          1447,
+          1451
+        ]
+      ],
+      "det": -2950,
+      "abs_det": 2950,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 5^2 × 59"
+    },
+    {
+      "i": 226,
+      "p1": 1439,
+      "p2": 1447,
+      "p3": 1451,
+      "p4": 1453,
+      "matrix": [
+        [
+          1439,
+          1447
+        ],
+        [
+          1451,
+          1453
+        ]
+      ],
+      "det": -8730,
+      "abs_det": 8730,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 3^2 × 5 × 97"
+    },
+    {
+      "i": 227,
+      "p1": 1447,
+      "p2": 1451,
+      "p3": 1453,
+      "p4": 1459,
+      "matrix": [
+        [
+          1447,
+          1451
+        ],
+        [
+          1453,
+          1459
+        ]
+      ],
+      "det": 2870,
+      "abs_det": 2870,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2 × 5 × 7 × 41"
+    },
+    {
+      "i": 228,
+      "p1": 1451,
+      "p2": 1453,
+      "p3": 1459,
+      "p4": 1471,
+      "matrix": [
+        [
+          1451,
+          1453
+        ],
+        [
+          1459,
+          1471
+        ]
+      ],
+      "det": 14494,
+      "abs_det": 14494,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2 × 7247"
+    },
+    {
+      "i": 229,
+      "p1": 1453,
+      "p2": 1459,
+      "p3": 1471,
+      "p4": 1481,
+      "matrix": [
+        [
+          1453,
+          1459
+        ],
+        [
+          1471,
+          1481
+        ]
+      ],
+      "det": 5704,
+      "abs_det": 5704,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2^3 × 23 × 31"
+    },
+    {
+      "i": 230,
+      "p1": 1459,
+      "p2": 1471,
+      "p3": 1481,
+      "p4": 1483,
+      "matrix": [
+        [
+          1459,
+          1471
+        ],
+        [
+          1481,
+          1483
+        ]
+      ],
+      "det": -14854,
+      "abs_det": 14854,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 7 × 1061"
+    },
+    {
+      "i": 231,
+      "p1": 1471,
+      "p2": 1481,
+      "p3": 1483,
+      "p4": 1487,
+      "matrix": [
+        [
+          1471,
+          1481
+        ],
+        [
+          1483,
+          1487
+        ]
+      ],
+      "det": -8946,
+      "abs_det": 8946,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 3^2 × 7 × 71"
+    },
+    {
+      "i": 232,
+      "p1": 1481,
+      "p2": 1483,
+      "p3": 1487,
+      "p4": 1489,
+      "matrix": [
+        [
+          1481,
+          1483
+        ],
+        [
+          1487,
+          1489
+        ]
+      ],
+      "det": -12,
+      "abs_det": 12,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 3"
+    },
+    {
+      "i": 233,
+      "p1": 1483,
+      "p2": 1487,
+      "p3": 1489,
+      "p4": 1493,
+      "matrix": [
+        [
+          1483,
+          1487
+        ],
+        [
+          1489,
+          1493
+        ]
+      ],
+      "det": -24,
+      "abs_det": 24,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2^3 × 3"
+    },
+    {
+      "i": 234,
+      "p1": 1487,
+      "p2": 1489,
+      "p3": 1493,
+      "p4": 1499,
+      "matrix": [
+        [
+          1487,
+          1489
+        ],
+        [
+          1493,
+          1499
+        ]
+      ],
+      "det": 5936,
+      "abs_det": 5936,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^4 × 7 × 53"
+    },
+    {
+      "i": 235,
+      "p1": 1489,
+      "p2": 1493,
+      "p3": 1499,
+      "p4": 1511,
+      "matrix": [
+        [
+          1489,
+          1493
+        ],
+        [
+          1499,
+          1511
+        ]
+      ],
+      "det": 11872,
+      "abs_det": 11872,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2^5 × 7 × 53"
+    },
+    {
+      "i": 236,
+      "p1": 1493,
+      "p2": 1499,
+      "p3": 1511,
+      "p4": 1523,
+      "matrix": [
+        [
+          1493,
+          1499
+        ],
+        [
+          1511,
+          1523
+        ]
+      ],
+      "det": 8850,
+      "abs_det": 8850,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2 × 3 × 5^2 × 59"
+    },
+    {
+      "i": 237,
+      "p1": 1499,
+      "p2": 1511,
+      "p3": 1523,
+      "p4": 1531,
+      "matrix": [
+        [
+          1499,
+          1511
+        ],
+        [
+          1523,
+          1531
+        ]
+      ],
+      "det": -6284,
+      "abs_det": 6284,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 1571"
+    },
+    {
+      "i": 238,
+      "p1": 1511,
+      "p2": 1523,
+      "p3": 1531,
+      "p4": 1543,
+      "matrix": [
+        [
+          1511,
+          1523
+        ],
+        [
+          1531,
+          1543
+        ]
+      ],
+      "det": -240,
+      "abs_det": 240,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^4 × 3 × 5"
+    },
+    {
+      "i": 239,
+      "p1": 1523,
+      "p2": 1531,
+      "p3": 1543,
+      "p4": 1549,
+      "matrix": [
+        [
+          1523,
+          1531
+        ],
+        [
+          1543,
+          1549
+        ]
+      ],
+      "det": -3206,
+      "abs_det": 3206,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 7 × 229"
+    },
+    {
+      "i": 240,
+      "p1": 1531,
+      "p2": 1543,
+      "p3": 1549,
+      "p4": 1553,
+      "matrix": [
+        [
+          1531,
+          1543
+        ],
+        [
+          1549,
+          1553
+        ]
+      ],
+      "det": -12464,
+      "abs_det": 12464,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2^4 × 19 × 41"
+    },
+    {
+      "i": 241,
+      "p1": 1543,
+      "p2": 1549,
+      "p3": 1553,
+      "p4": 1559,
+      "matrix": [
+        [
+          1543,
+          1549
+        ],
+        [
+          1553,
+          1559
+        ]
+      ],
+      "det": -60,
+      "abs_det": 60,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 3 × 5"
+    },
+    {
+      "i": 242,
+      "p1": 1549,
+      "p2": 1553,
+      "p3": 1559,
+      "p4": 1567,
+      "matrix": [
+        [
+          1549,
+          1553
+        ],
+        [
+          1559,
+          1567
+        ]
+      ],
+      "det": 6156,
+      "abs_det": 6156,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2^2 × 3^4 × 19"
+    },
+    {
+      "i": 243,
+      "p1": 1553,
+      "p2": 1559,
+      "p3": 1567,
+      "p4": 1571,
+      "matrix": [
+        [
+          1553,
+          1559
+        ],
+        [
+          1567,
+          1571
+        ]
+      ],
+      "det": -3190,
+      "abs_det": 3190,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 5 × 11 × 29"
+    },
+    {
+      "i": 244,
+      "p1": 1559,
+      "p2": 1567,
+      "p3": 1571,
+      "p4": 1579,
+      "matrix": [
+        [
+          1559,
+          1567
+        ],
+        [
+          1571,
+          1579
+        ]
+      ],
+      "det": -96,
+      "abs_det": 96,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^5 × 3"
+    },
+    {
+      "i": 245,
+      "p1": 1567,
+      "p2": 1571,
+      "p3": 1579,
+      "p4": 1583,
+      "matrix": [
+        [
+          1567,
+          1571
+        ],
+        [
+          1579,
+          1583
+        ]
+      ],
+      "det": -48,
+      "abs_det": 48,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^4 × 3"
+    },
+    {
+      "i": 246,
+      "p1": 1571,
+      "p2": 1579,
+      "p3": 1583,
+      "p4": 1597,
+      "matrix": [
+        [
+          1571,
+          1579
+        ],
+        [
+          1583,
+          1597
+        ]
+      ],
+      "det": 9330,
+      "abs_det": 9330,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2 × 3 × 5 × 311"
+    },
+    {
+      "i": 247,
+      "p1": 1579,
+      "p2": 1583,
+      "p3": 1597,
+      "p4": 1601,
+      "matrix": [
+        [
+          1579,
+          1583
+        ],
+        [
+          1597,
+          1601
+        ]
+      ],
+      "det": -72,
+      "abs_det": 72,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2^3 × 3^2"
+    },
+    {
+      "i": 248,
+      "p1": 1583,
+      "p2": 1597,
+      "p3": 1601,
+      "p4": 1607,
+      "matrix": [
+        [
+          1583,
+          1597
+        ],
+        [
+          1601,
+          1607
+        ]
+      ],
+      "det": -12916,
+      "abs_det": 12916,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 3229"
+    },
+    {
+      "i": 249,
+      "p1": 1597,
+      "p2": 1601,
+      "p3": 1607,
+      "p4": 1609,
+      "matrix": [
+        [
+          1597,
+          1601
+        ],
+        [
+          1607,
+          1609
+        ]
+      ],
+      "det": -3234,
+      "abs_det": 3234,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 3 × 7^2 × 11"
+    },
+    {
+      "i": 250,
+      "p1": 1601,
+      "p2": 1607,
+      "p3": 1609,
+      "p4": 1613,
+      "matrix": [
+        [
+          1601,
+          1607
+        ],
+        [
+          1609,
+          1613
+        ]
+      ],
+      "det": -3250,
+      "abs_det": 3250,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 5^3 × 13"
+    },
+    {
+      "i": 251,
+      "p1": 1607,
+      "p2": 1609,
+      "p3": 1613,
+      "p4": 1619,
+      "matrix": [
+        [
+          1607,
+          1609
+        ],
+        [
+          1613,
+          1619
+        ]
+      ],
+      "det": 6416,
+      "abs_det": 6416,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^4 × 401"
+    },
+    {
+      "i": 252,
+      "p1": 1609,
+      "p2": 1613,
+      "p3": 1619,
+      "p4": 1621,
+      "matrix": [
+        [
+          1609,
+          1613
+        ],
+        [
+          1619,
+          1621
+        ]
+      ],
+      "det": -3258,
+      "abs_det": 3258,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 3^2 × 181"
+    },
+    {
+      "i": 253,
+      "p1": 1613,
+      "p2": 1619,
+      "p3": 1621,
+      "p4": 1627,
+      "matrix": [
+        [
+          1613,
+          1619
+        ],
+        [
+          1621,
+          1627
+        ]
+      ],
+      "det": -48,
+      "abs_det": 48,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^4 × 3"
+    },
+    {
+      "i": 254,
+      "p1": 1619,
+      "p2": 1621,
+      "p3": 1627,
+      "p4": 1637,
+      "matrix": [
+        [
+          1619,
+          1621
+        ],
+        [
+          1627,
+          1637
+        ]
+      ],
+      "det": 12936,
+      "abs_det": 12936,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2^3 × 3 × 7^2 × 11"
+    },
+    {
+      "i": 255,
+      "p1": 1621,
+      "p2": 1627,
+      "p3": 1637,
+      "p4": 1657,
+      "matrix": [
+        [
+          1621,
+          1627
+        ],
+        [
+          1637,
+          1657
+        ]
+      ],
+      "det": 22598,
+      "abs_det": 22598,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2 × 11299"
+    },
+    {
+      "i": 256,
+      "p1": 1627,
+      "p2": 1637,
+      "p3": 1657,
+      "p4": 1663,
+      "matrix": [
+        [
+          1627,
+          1637
+        ],
+        [
+          1657,
+          1663
+        ]
+      ],
+      "det": -6808,
+      "abs_det": 6808,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 23 × 37"
+    },
+    {
+      "i": 257,
+      "p1": 1637,
+      "p2": 1657,
+      "p3": 1663,
+      "p4": 1667,
+      "matrix": [
+        [
+          1637,
+          1657
+        ],
+        [
+          1663,
+          1667
+        ]
+      ],
+      "det": -26712,
+      "abs_det": 26712,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 3^2 × 7 × 53"
+    },
+    {
+      "i": 258,
+      "p1": 1657,
+      "p2": 1663,
+      "p3": 1667,
+      "p4": 1669,
+      "matrix": [
+        [
+          1657,
+          1663
+        ],
+        [
+          1667,
+          1669
+        ]
+      ],
+      "det": -6688,
+      "abs_det": 6688,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^5 × 11 × 19"
+    },
+    {
+      "i": 259,
+      "p1": 1663,
+      "p2": 1667,
+      "p3": 1669,
+      "p4": 1693,
+      "matrix": [
+        [
+          1663,
+          1667
+        ],
+        [
+          1669,
+          1693
+        ]
+      ],
+      "det": 33236,
+      "abs_det": 33236,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2^2 × 7 × 1187"
+    },
+    {
+      "i": 260,
+      "p1": 1667,
+      "p2": 1669,
+      "p3": 1693,
+      "p4": 1697,
+      "matrix": [
+        [
+          1667,
+          1669
+        ],
+        [
+          1693,
+          1697
+        ]
+      ],
+      "det": 3282,
+      "abs_det": 3282,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "POS"
+      ],
+      "factors": "2 × 3 × 547"
+    },
+    {
+      "i": 261,
+      "p1": 1669,
+      "p2": 1693,
+      "p3": 1697,
+      "p4": 1699,
+      "matrix": [
+        [
+          1669,
+          1693
+        ],
+        [
+          1697,
+          1699
+        ]
+      ],
+      "det": -37390,
+      "abs_det": 37390,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 5 × 3739"
+    },
+    {
+      "i": 262,
+      "p1": 1693,
+      "p2": 1697,
+      "p3": 1699,
+      "p4": 1709,
+      "matrix": [
+        [
+          1693,
+          1697
+        ],
+        [
+          1699,
+          1709
+        ]
+      ],
+      "det": 10134,
+      "abs_det": 10134,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2 × 3^2 × 563"
+    },
+    {
+      "i": 263,
+      "p1": 1697,
+      "p2": 1699,
+      "p3": 1709,
+      "p4": 1721,
+      "matrix": [
+        [
+          1697,
+          1699
+        ],
+        [
+          1709,
+          1721
+        ]
+      ],
+      "det": 16946,
+      "abs_det": 16946,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2 × 37 × 229"
+    },
+    {
+      "i": 264,
+      "p1": 1699,
+      "p2": 1709,
+      "p3": 1721,
+      "p4": 1723,
+      "matrix": [
+        [
+          1699,
+          1709
+        ],
+        [
+          1721,
+          1723
+        ]
+      ],
+      "det": -13812,
+      "abs_det": 13812,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 3 × 1151"
+    },
+    {
+      "i": 265,
+      "p1": 1709,
+      "p2": 1721,
+      "p3": 1723,
+      "p4": 1733,
+      "matrix": [
+        [
+          1709,
+          1721
+        ],
+        [
+          1723,
+          1733
+        ]
+      ],
+      "det": -3586,
+      "abs_det": 3586,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 11 × 163"
+    },
+    {
+      "i": 266,
+      "p1": 1721,
+      "p2": 1723,
+      "p3": 1733,
+      "p4": 1741,
+      "matrix": [
+        [
+          1721,
+          1723
+        ],
+        [
+          1733,
+          1741
+        ]
+      ],
+      "det": 10302,
+      "abs_det": 10302,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2 × 3 × 17 × 101"
+    },
+    {
+      "i": 267,
+      "p1": 1723,
+      "p2": 1733,
+      "p3": 1741,
+      "p4": 1747,
+      "matrix": [
+        [
+          1723,
+          1733
+        ],
+        [
+          1741,
+          1747
+        ]
+      ],
+      "det": -7072,
+      "abs_det": 7072,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^5 × 13 × 17"
+    },
+    {
+      "i": 268,
+      "p1": 1733,
+      "p2": 1741,
+      "p3": 1747,
+      "p4": 1753,
+      "matrix": [
+        [
+          1733,
+          1741
+        ],
+        [
+          1747,
+          1753
+        ]
+      ],
+      "det": -3578,
+      "abs_det": 3578,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 1789"
+    },
+    {
+      "i": 269,
+      "p1": 1741,
+      "p2": 1747,
+      "p3": 1753,
+      "p4": 1759,
+      "matrix": [
+        [
+          1741,
+          1747
+        ],
+        [
+          1753,
+          1759
+        ]
+      ],
+      "det": -72,
+      "abs_det": 72,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 3^2"
+    },
+    {
+      "i": 270,
+      "p1": 1747,
+      "p2": 1753,
+      "p3": 1759,
+      "p4": 1777,
+      "matrix": [
+        [
+          1747,
+          1753
+        ],
+        [
+          1759,
+          1777
+        ]
+      ],
+      "det": 20892,
+      "abs_det": 20892,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2^2 × 3 × 1741"
+    },
+    {
+      "i": 271,
+      "p1": 1753,
+      "p2": 1759,
+      "p3": 1777,
+      "p4": 1783,
+      "matrix": [
+        [
+          1753,
+          1759
+        ],
+        [
+          1777,
+          1783
+        ]
+      ],
+      "det": -144,
+      "abs_det": 144,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^4 × 3^2"
+    },
+    {
+      "i": 272,
+      "p1": 1759,
+      "p2": 1777,
+      "p3": 1783,
+      "p4": 1787,
+      "matrix": [
+        [
+          1759,
+          1777
+        ],
+        [
+          1783,
+          1787
+        ]
+      ],
+      "det": -25058,
+      "abs_det": 25058,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 11 × 17 × 67"
+    },
+    {
+      "i": 273,
+      "p1": 1777,
+      "p2": 1783,
+      "p3": 1787,
+      "p4": 1789,
+      "matrix": [
+        [
+          1777,
+          1783
+        ],
+        [
+          1787,
+          1789
+        ]
+      ],
+      "det": -7168,
+      "abs_det": 7168,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^10 × 7"
+    },
+    {
+      "i": 274,
+      "p1": 1783,
+      "p2": 1787,
+      "p3": 1789,
+      "p4": 1801,
+      "matrix": [
+        [
+          1783,
+          1787
+        ],
+        [
+          1789,
+          1801
+        ]
+      ],
+      "det": 14240,
+      "abs_det": 14240,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2^5 × 5 × 89"
+    },
+    {
+      "i": 275,
+      "p1": 1787,
+      "p2": 1789,
+      "p3": 1801,
+      "p4": 1811,
+      "matrix": [
+        [
+          1787,
+          1789
+        ],
+        [
+          1801,
+          1811
+        ]
+      ],
+      "det": 14268,
+      "abs_det": 14268,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^2 × 3 × 29 × 41"
+    },
+    {
+      "i": 276,
+      "p1": 1789,
+      "p2": 1801,
+      "p3": 1811,
+      "p4": 1823,
+      "matrix": [
+        [
+          1789,
+          1801
+        ],
+        [
+          1811,
+          1823
+        ]
+      ],
+      "det": -264,
+      "abs_det": 264,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 3 × 11"
+    },
+    {
+      "i": 277,
+      "p1": 1801,
+      "p2": 1811,
+      "p3": 1823,
+      "p4": 1831,
+      "matrix": [
+        [
+          1801,
+          1811
+        ],
+        [
+          1823,
+          1831
+        ]
+      ],
+      "det": -3822,
+      "abs_det": 3822,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 3 × 7^2 × 13"
+    },
+    {
+      "i": 278,
+      "p1": 1811,
+      "p2": 1823,
+      "p3": 1831,
+      "p4": 1847,
+      "matrix": [
+        [
+          1811,
+          1823
+        ],
+        [
+          1831,
+          1847
+        ]
+      ],
+      "det": 7004,
+      "abs_det": 7004,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2^2 × 17 × 103"
+    },
+    {
+      "i": 279,
+      "p1": 1823,
+      "p2": 1831,
+      "p3": 1847,
+      "p4": 1861,
+      "matrix": [
+        [
+          1823,
+          1831
+        ],
+        [
+          1847,
+          1861
+        ]
+      ],
+      "det": 10746,
+      "abs_det": 10746,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2 × 3^3 × 199"
+    },
+    {
+      "i": 280,
+      "p1": 1831,
+      "p2": 1847,
+      "p3": 1861,
+      "p4": 1867,
+      "matrix": [
+        [
+          1831,
+          1847
+        ],
+        [
+          1861,
+          1867
+        ]
+      ],
+      "det": -18790,
+      "abs_det": 18790,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 5 × 1879"
+    },
+    {
+      "i": 281,
+      "p1": 1847,
+      "p2": 1861,
+      "p3": 1867,
+      "p4": 1871,
+      "matrix": [
+        [
+          1847,
+          1861
+        ],
+        [
+          1867,
+          1871
+        ]
+      ],
+      "det": -18750,
+      "abs_det": 18750,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 3 × 5^5"
+    },
+    {
+      "i": 282,
+      "p1": 1861,
+      "p2": 1867,
+      "p3": 1871,
+      "p4": 1873,
+      "matrix": [
+        [
+          1861,
+          1867
+        ],
+        [
+          1871,
+          1873
+        ]
+      ],
+      "det": -7504,
+      "abs_det": 7504,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^4 × 7 × 67"
+    },
+    {
+      "i": 283,
+      "p1": 1867,
+      "p2": 1871,
+      "p3": 1873,
+      "p4": 1877,
+      "matrix": [
+        [
+          1867,
+          1871
+        ],
+        [
+          1873,
+          1877
+        ]
+      ],
+      "det": -24,
+      "abs_det": 24,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2^3 × 3"
+    },
+    {
+      "i": 284,
+      "p1": 1871,
+      "p2": 1873,
+      "p3": 1877,
+      "p4": 1879,
+      "matrix": [
+        [
+          1871,
+          1873
+        ],
+        [
+          1877,
+          1879
+        ]
+      ],
+      "det": -12,
+      "abs_det": 12,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 3"
+    },
+    {
+      "i": 285,
+      "p1": 1873,
+      "p2": 1877,
+      "p3": 1879,
+      "p4": 1889,
+      "matrix": [
+        [
+          1873,
+          1877
+        ],
+        [
+          1879,
+          1889
+        ]
+      ],
+      "det": 11214,
+      "abs_det": 11214,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2 × 3^2 × 7 × 89"
+    },
+    {
+      "i": 286,
+      "p1": 1877,
+      "p2": 1879,
+      "p3": 1889,
+      "p4": 1901,
+      "matrix": [
+        [
+          1877,
+          1879
+        ],
+        [
+          1889,
+          1901
+        ]
+      ],
+      "det": 18746,
+      "abs_det": 18746,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2 × 7 × 13 × 103"
+    },
+    {
+      "i": 287,
+      "p1": 1879,
+      "p2": 1889,
+      "p3": 1901,
+      "p4": 1907,
+      "matrix": [
+        [
+          1879,
+          1889
+        ],
+        [
+          1901,
+          1907
+        ]
+      ],
+      "det": -7736,
+      "abs_det": 7736,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 967"
+    },
+    {
+      "i": 288,
+      "p1": 1889,
+      "p2": 1901,
+      "p3": 1907,
+      "p4": 1913,
+      "matrix": [
+        [
+          1889,
+          1901
+        ],
+        [
+          1907,
+          1913
+        ]
+      ],
+      "det": -11550,
+      "abs_det": 11550,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 3 × 5^2 × 7 × 11"
+    },
+    {
+      "i": 289,
+      "p1": 1901,
+      "p2": 1907,
+      "p3": 1913,
+      "p4": 1931,
+      "matrix": [
+        [
+          1901,
+          1907
+        ],
+        [
+          1913,
+          1931
+        ]
+      ],
+      "det": 22740,
+      "abs_det": 22740,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^2 × 3 × 5 × 379"
+    },
+    {
+      "i": 290,
+      "p1": 1907,
+      "p2": 1913,
+      "p3": 1931,
+      "p4": 1933,
+      "matrix": [
+        [
+          1907,
+          1913
+        ],
+        [
+          1931,
+          1933
+        ]
+      ],
+      "det": -7772,
+      "abs_det": 7772,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 29 × 67"
+    },
+    {
+      "i": 291,
+      "p1": 1913,
+      "p2": 1931,
+      "p3": 1933,
+      "p4": 1949,
+      "matrix": [
+        [
+          1913,
+          1931
+        ],
+        [
+          1933,
+          1949
+        ]
+      ],
+      "det": -4186,
+      "abs_det": 4186,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 7 × 13 × 23"
+    },
+    {
+      "i": 292,
+      "p1": 1931,
+      "p2": 1933,
+      "p3": 1949,
+      "p4": 1951,
+      "matrix": [
+        [
+          1931,
+          1933
+        ],
+        [
+          1949,
+          1951
+        ]
+      ],
+      "det": -36,
+      "abs_det": 36,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 3^2"
+    },
+    {
+      "i": 293,
+      "p1": 1933,
+      "p2": 1949,
+      "p3": 1951,
+      "p4": 1973,
+      "matrix": [
+        [
+          1933,
+          1949
+        ],
+        [
+          1951,
+          1973
+        ]
+      ],
+      "det": 11310,
+      "abs_det": 11310,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2 × 3 × 5 × 13 × 29"
+    },
+    {
+      "i": 294,
+      "p1": 1949,
+      "p2": 1951,
+      "p3": 1973,
+      "p4": 1979,
+      "matrix": [
+        [
+          1949,
+          1951
+        ],
+        [
+          1973,
+          1979
+        ]
+      ],
+      "det": 7748,
+      "abs_det": 7748,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^2 × 13 × 149"
+    },
+    {
+      "i": 295,
+      "p1": 1951,
+      "p2": 1973,
+      "p3": 1979,
+      "p4": 1987,
+      "matrix": [
+        [
+          1951,
+          1973
+        ],
+        [
+          1979,
+          1987
+        ]
+      ],
+      "det": -27930,
+      "abs_det": 27930,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 3 × 5 × 7^2 × 19"
+    },
+    {
+      "i": 296,
+      "p1": 1973,
+      "p2": 1979,
+      "p3": 1987,
+      "p4": 1993,
+      "matrix": [
+        [
+          1973,
+          1979
+        ],
+        [
+          1987,
+          1993
+        ]
+      ],
+      "det": -84,
+      "abs_det": 84,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 3 × 7"
+    },
+    {
+      "i": 297,
+      "p1": 1979,
+      "p2": 1987,
+      "p3": 1993,
+      "p4": 1997,
+      "matrix": [
+        [
+          1979,
+          1987
+        ],
+        [
+          1993,
+          1997
+        ]
+      ],
+      "det": -8028,
+      "abs_det": 8028,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 3^2 × 223"
+    },
+    {
+      "i": 298,
+      "p1": 1987,
+      "p2": 1993,
+      "p3": 1997,
+      "p4": 1999,
+      "matrix": [
+        [
+          1987,
+          1993
+        ],
+        [
+          1997,
+          1999
+        ]
+      ],
+      "det": -8008,
+      "abs_det": 8008,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 7 × 11 × 13"
+    },
+    {
+      "i": 299,
+      "p1": 1993,
+      "p2": 1997,
+      "p3": 1999,
+      "p4": 2003,
+      "matrix": [
+        [
+          1993,
+          1997
+        ],
+        [
+          1999,
+          2003
+        ]
+      ],
+      "det": -24,
+      "abs_det": 24,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 3"
+    },
+    {
+      "i": 300,
+      "p1": 1997,
+      "p2": 1999,
+      "p3": 2003,
+      "p4": 2011,
+      "matrix": [
+        [
+          1997,
+          1999
+        ],
+        [
+          2003,
+          2011
+        ]
+      ],
+      "det": 11970,
+      "abs_det": 11970,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2 × 3^2 × 5 × 7 × 19"
+    },
+    {
+      "i": 301,
+      "p1": 1999,
+      "p2": 2003,
+      "p3": 2011,
+      "p4": 2017,
+      "matrix": [
+        [
+          1999,
+          2003
+        ],
+        [
+          2011,
+          2017
+        ]
+      ],
+      "det": 3950,
+      "abs_det": 3950,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2 × 5^2 × 79"
+    },
+    {
+      "i": 302,
+      "p1": 2003,
+      "p2": 2011,
+      "p3": 2017,
+      "p4": 2027,
+      "matrix": [
+        [
+          2003,
+          2011
+        ],
+        [
+          2017,
+          2027
+        ]
+      ],
+      "det": 3894,
+      "abs_det": 3894,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2 × 3 × 11 × 59"
+    },
+    {
+      "i": 303,
+      "p1": 2011,
+      "p2": 2017,
+      "p3": 2027,
+      "p4": 2029,
+      "matrix": [
+        [
+          2011,
+          2017
+        ],
+        [
+          2027,
+          2029
+        ]
+      ],
+      "det": -8140,
+      "abs_det": 8140,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 5 × 11 × 37"
+    },
+    {
+      "i": 304,
+      "p1": 2017,
+      "p2": 2027,
+      "p3": 2029,
+      "p4": 2039,
+      "matrix": [
+        [
+          2017,
+          2027
+        ],
+        [
+          2029,
+          2039
+        ]
+      ],
+      "det": -120,
+      "abs_det": 120,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 3 × 5"
+    },
+    {
+      "i": 305,
+      "p1": 2027,
+      "p2": 2029,
+      "p3": 2039,
+      "p4": 2053,
+      "matrix": [
+        [
+          2027,
+          2029
+        ],
+        [
+          2039,
+          2053
+        ]
+      ],
+      "det": 24300,
+      "abs_det": 24300,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2^2 × 3^5 × 5^2"
+    },
+    {
+      "i": 306,
+      "p1": 2029,
+      "p2": 2039,
+      "p3": 2053,
+      "p4": 2063,
+      "matrix": [
+        [
+          2029,
+          2039
+        ],
+        [
+          2053,
+          2063
+        ]
+      ],
+      "det": -240,
+      "abs_det": 240,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^4 × 3 × 5"
+    },
+    {
+      "i": 307,
+      "p1": 2039,
+      "p2": 2053,
+      "p3": 2063,
+      "p4": 2069,
+      "matrix": [
+        [
+          2039,
+          2053
+        ],
+        [
+          2063,
+          2069
+        ]
+      ],
+      "det": -16648,
+      "abs_det": 16648,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^3 × 2081"
+    },
+    {
+      "i": 308,
+      "p1": 2053,
+      "p2": 2063,
+      "p3": 2069,
+      "p4": 2081,
+      "matrix": [
+        [
+          2053,
+          2063
+        ],
+        [
+          2069,
+          2081
+        ]
+      ],
+      "det": 3946,
+      "abs_det": 3946,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2 × 1973"
+    },
+    {
+      "i": 309,
+      "p1": 2063,
+      "p2": 2069,
+      "p3": 2081,
+      "p4": 2083,
+      "matrix": [
+        [
+          2063,
+          2069
+        ],
+        [
+          2081,
+          2083
+        ]
+      ],
+      "det": -8360,
+      "abs_det": 8360,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 5 × 11 × 19"
+    },
+    {
+      "i": 310,
+      "p1": 2069,
+      "p2": 2081,
+      "p3": 2083,
+      "p4": 2087,
+      "matrix": [
+        [
+          2069,
+          2081
+        ],
+        [
+          2083,
+          2087
+        ]
+      ],
+      "det": -16720,
+      "abs_det": 16720,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^4 × 5 × 11 × 19"
+    },
+    {
+      "i": 311,
+      "p1": 2081,
+      "p2": 2083,
+      "p3": 2087,
+      "p4": 2089,
+      "matrix": [
+        [
+          2081,
+          2083
+        ],
+        [
+          2087,
+          2089
+        ]
+      ],
+      "det": -12,
+      "abs_det": 12,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 3"
+    },
+    {
+      "i": 312,
+      "p1": 2083,
+      "p2": 2087,
+      "p3": 2089,
+      "p4": 2099,
+      "matrix": [
+        [
+          2083,
+          2087
+        ],
+        [
+          2089,
+          2099
+        ]
+      ],
+      "det": 12474,
+      "abs_det": 12474,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2 × 3^4 × 7 × 11"
+    },
+    {
+      "i": 313,
+      "p1": 2087,
+      "p2": 2089,
+      "p3": 2099,
+      "p4": 2111,
+      "matrix": [
+        [
+          2087,
+          2089
+        ],
+        [
+          2099,
+          2111
+        ]
+      ],
+      "det": 20846,
+      "abs_det": 20846,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2 × 7 × 1489"
+    },
+    {
+      "i": 314,
+      "p1": 2089,
+      "p2": 2099,
+      "p3": 2111,
+      "p4": 2113,
+      "matrix": [
+        [
+          2089,
+          2099
+        ],
+        [
+          2111,
+          2113
+        ]
+      ],
+      "det": -16932,
+      "abs_det": 16932,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 3 × 17 × 83"
+    },
+    {
+      "i": 315,
+      "p1": 2099,
+      "p2": 2111,
+      "p3": 2113,
+      "p4": 2129,
+      "matrix": [
+        [
+          2099,
+          2111
+        ],
+        [
+          2113,
+          2129
+        ]
+      ],
+      "det": 8228,
+      "abs_det": 8228,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2^2 × 11^2 × 17"
+    },
+    {
+      "i": 316,
+      "p1": 2111,
+      "p2": 2113,
+      "p3": 2129,
+      "p4": 2131,
+      "matrix": [
+        [
+          2111,
+          2113
+        ],
+        [
+          2129,
+          2131
+        ]
+      ],
+      "det": -36,
+      "abs_det": 36,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 3^2"
+    },
+    {
+      "i": 317,
+      "p1": 2113,
+      "p2": 2129,
+      "p3": 2131,
+      "p4": 2137,
+      "matrix": [
+        [
+          2113,
+          2129
+        ],
+        [
+          2131,
+          2137
+        ]
+      ],
+      "det": -21418,
+      "abs_det": 21418,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 10709"
+    },
+    {
+      "i": 318,
+      "p1": 2129,
+      "p2": 2131,
+      "p3": 2137,
+      "p4": 2141,
+      "matrix": [
+        [
+          2129,
+          2131
+        ],
+        [
+          2137,
+          2141
+        ]
+      ],
+      "det": 4242,
+      "abs_det": 4242,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2 × 3 × 7 × 101"
+    },
+    {
+      "i": 319,
+      "p1": 2131,
+      "p2": 2137,
+      "p3": 2141,
+      "p4": 2143,
+      "matrix": [
+        [
+          2131,
+          2137
+        ],
+        [
+          2141,
+          2143
+        ]
+      ],
+      "det": -8584,
+      "abs_det": 8584,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 29 × 37"
+    },
+    {
+      "i": 320,
+      "p1": 2137,
+      "p2": 2141,
+      "p3": 2143,
+      "p4": 2153,
+      "matrix": [
+        [
+          2137,
+          2141
+        ],
+        [
+          2143,
+          2153
+        ]
+      ],
+      "det": 12798,
+      "abs_det": 12798,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2 × 3^4 × 79"
+    },
+    {
+      "i": 321,
+      "p1": 2141,
+      "p2": 2143,
+      "p3": 2153,
+      "p4": 2161,
+      "matrix": [
+        [
+          2141,
+          2143
+        ],
+        [
+          2153,
+          2161
+        ]
+      ],
+      "det": 12822,
+      "abs_det": 12822,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2 × 3 × 2137"
+    },
+    {
+      "i": 322,
+      "p1": 2143,
+      "p2": 2153,
+      "p3": 2161,
+      "p4": 2179,
+      "matrix": [
+        [
+          2143,
+          2153
+        ],
+        [
+          2161,
+          2179
+        ]
+      ],
+      "det": 16964,
+      "abs_det": 16964,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^2 × 4241"
+    },
+    {
+      "i": 323,
+      "p1": 2153,
+      "p2": 2161,
+      "p3": 2179,
+      "p4": 2203,
+      "matrix": [
+        [
+          2153,
+          2161
+        ],
+        [
+          2179,
+          2203
+        ]
+      ],
+      "det": 34240,
+      "abs_det": 34240,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2^6 × 5 × 107"
+    },
+    {
+      "i": 324,
+      "p1": 2161,
+      "p2": 2179,
+      "p3": 2203,
+      "p4": 2207,
+      "matrix": [
+        [
+          2161,
+          2179
+        ],
+        [
+          2203,
+          2207
+        ]
+      ],
+      "det": -31010,
+      "abs_det": 31010,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 5 × 7 × 443"
+    },
+    {
+      "i": 325,
+      "p1": 2179,
+      "p2": 2203,
+      "p3": 2207,
+      "p4": 2213,
+      "matrix": [
+        [
+          2179,
+          2203
+        ],
+        [
+          2207,
+          2213
+        ]
+      ],
+      "det": -39894,
+      "abs_det": 39894,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 3 × 61 × 109"
+    },
+    {
+      "i": 326,
+      "p1": 2203,
+      "p2": 2207,
+      "p3": 2213,
+      "p4": 2221,
+      "matrix": [
+        [
+          2203,
+          2207
+        ],
+        [
+          2213,
+          2221
+        ]
+      ],
+      "det": 8772,
+      "abs_det": 8772,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2^2 × 3 × 17 × 43"
+    },
+    {
+      "i": 327,
+      "p1": 2207,
+      "p2": 2213,
+      "p3": 2221,
+      "p4": 2237,
+      "matrix": [
+        [
+          2207,
+          2213
+        ],
+        [
+          2221,
+          2237
+        ]
+      ],
+      "det": 21986,
+      "abs_det": 21986,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "POS"
+      ],
+      "factors": "2 × 10993"
+    },
+    {
+      "i": 328,
+      "p1": 2213,
+      "p2": 2221,
+      "p3": 2237,
+      "p4": 2239,
+      "matrix": [
+        [
+          2213,
+          2221
+        ],
+        [
+          2237,
+          2239
+        ]
+      ],
+      "det": -13470,
+      "abs_det": 13470,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 3 × 5 × 449"
+    },
+    {
+      "i": 329,
+      "p1": 2221,
+      "p2": 2237,
+      "p3": 2239,
+      "p4": 2243,
+      "matrix": [
+        [
+          2221,
+          2237
+        ],
+        [
+          2239,
+          2243
+        ]
+      ],
+      "det": -26940,
+      "abs_det": 26940,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 3 × 5 × 449"
+    },
+    {
+      "i": 330,
+      "p1": 2237,
+      "p2": 2239,
+      "p3": 2243,
+      "p4": 2251,
+      "matrix": [
+        [
+          2237,
+          2239
+        ],
+        [
+          2243,
+          2251
+        ]
+      ],
+      "det": 13410,
+      "abs_det": 13410,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2 × 3^2 × 5 × 149"
+    },
+    {
+      "i": 331,
+      "p1": 2239,
+      "p2": 2243,
+      "p3": 2251,
+      "p4": 2267,
+      "matrix": [
+        [
+          2239,
+          2243
+        ],
+        [
+          2251,
+          2267
+        ]
+      ],
+      "det": 26820,
+      "abs_det": 26820,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2^2 × 3^2 × 5 × 149"
+    },
+    {
+      "i": 332,
+      "p1": 2243,
+      "p2": 2251,
+      "p3": 2267,
+      "p4": 2269,
+      "matrix": [
+        [
+          2243,
+          2251
+        ],
+        [
+          2267,
+          2269
+        ]
+      ],
+      "det": -13650,
+      "abs_det": 13650,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 3 × 5^2 × 7 × 13"
+    },
+    {
+      "i": 333,
+      "p1": 2251,
+      "p2": 2267,
+      "p3": 2269,
+      "p4": 2273,
+      "matrix": [
+        [
+          2251,
+          2267
+        ],
+        [
+          2269,
+          2273
+        ]
+      ],
+      "det": -27300,
+      "abs_det": 27300,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 3 × 5^2 × 7 × 13"
+    },
+    {
+      "i": 334,
+      "p1": 2267,
+      "p2": 2269,
+      "p3": 2273,
+      "p4": 2281,
+      "matrix": [
+        [
+          2267,
+          2269
+        ],
+        [
+          2273,
+          2281
+        ]
+      ],
+      "det": 13590,
+      "abs_det": 13590,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "POS"
+      ],
+      "factors": "2 × 3^2 × 5 × 151"
+    },
+    {
+      "i": 335,
+      "p1": 2269,
+      "p2": 2273,
+      "p3": 2281,
+      "p4": 2287,
+      "matrix": [
+        [
+          2269,
+          2273
+        ],
+        [
+          2281,
+          2287
+        ]
+      ],
+      "det": 4490,
+      "abs_det": 4490,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2 × 5 × 449"
+    },
+    {
+      "i": 336,
+      "p1": 2273,
+      "p2": 2281,
+      "p3": 2287,
+      "p4": 2293,
+      "matrix": [
+        [
+          2273,
+          2281
+        ],
+        [
+          2287,
+          2293
+        ]
+      ],
+      "det": -4658,
+      "abs_det": 4658,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 17 × 137"
+    },
+    {
+      "i": 337,
+      "p1": 2281,
+      "p2": 2287,
+      "p3": 2293,
+      "p4": 2297,
+      "matrix": [
+        [
+          2281,
+          2287
+        ],
+        [
+          2293,
+          2297
+        ]
+      ],
+      "det": -4634,
+      "abs_det": 4634,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 7 × 331"
+    },
+    {
+      "i": 338,
+      "p1": 2287,
+      "p2": 2293,
+      "p3": 2297,
+      "p4": 2309,
+      "matrix": [
+        [
+          2287,
+          2293
+        ],
+        [
+          2297,
+          2309
+        ]
+      ],
+      "det": 13662,
+      "abs_det": 13662,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "POS"
+      ],
+      "factors": "2 × 3^3 × 11 × 23"
+    },
+    {
+      "i": 339,
+      "p1": 2293,
+      "p2": 2297,
+      "p3": 2309,
+      "p4": 2311,
+      "matrix": [
+        [
+          2293,
+          2297
+        ],
+        [
+          2309,
+          2311
+        ]
+      ],
+      "det": -4650,
+      "abs_det": 4650,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 3 × 5^2 × 31"
+    },
+    {
+      "i": 340,
+      "p1": 2297,
+      "p2": 2309,
+      "p3": 2311,
+      "p4": 2333,
+      "matrix": [
+        [
+          2297,
+          2309
+        ],
+        [
+          2311,
+          2333
+        ]
+      ],
+      "det": 22802,
+      "abs_det": 22802,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2 × 13 × 877"
+    },
+    {
+      "i": 341,
+      "p1": 2309,
+      "p2": 2311,
+      "p3": 2333,
+      "p4": 2339,
+      "matrix": [
+        [
+          2309,
+          2311
+        ],
+        [
+          2333,
+          2339
+        ]
+      ],
+      "det": 9188,
+      "abs_det": 9188,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^2 × 2297"
+    },
+    {
+      "i": 342,
+      "p1": 2311,
+      "p2": 2333,
+      "p3": 2339,
+      "p4": 2341,
+      "matrix": [
+        [
+          2311,
+          2333
+        ],
+        [
+          2339,
+          2341
+        ]
+      ],
+      "det": -46836,
+      "abs_det": 46836,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 3^2 × 1301"
+    },
+    {
+      "i": 343,
+      "p1": 2333,
+      "p2": 2339,
+      "p3": 2341,
+      "p4": 2347,
+      "matrix": [
+        [
+          2333,
+          2339
+        ],
+        [
+          2341,
+          2347
+        ]
+      ],
+      "det": -48,
+      "abs_det": 48,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^4 × 3"
+    },
+    {
+      "i": 344,
+      "p1": 2339,
+      "p2": 2341,
+      "p3": 2347,
+      "p4": 2351,
+      "matrix": [
+        [
+          2339,
+          2341
+        ],
+        [
+          2347,
+          2351
+        ]
+      ],
+      "det": 4662,
+      "abs_det": 4662,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2 × 3^2 × 7 × 37"
+    },
+    {
+      "i": 345,
+      "p1": 2341,
+      "p2": 2347,
+      "p3": 2351,
+      "p4": 2357,
+      "matrix": [
+        [
+          2341,
+          2347
+        ],
+        [
+          2351,
+          2357
+        ]
+      ],
+      "det": -60,
+      "abs_det": 60,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 3 × 5"
+    },
+    {
+      "i": 346,
+      "p1": 2347,
+      "p2": 2351,
+      "p3": 2357,
+      "p4": 2371,
+      "matrix": [
+        [
+          2347,
+          2351
+        ],
+        [
+          2357,
+          2371
+        ]
+      ],
+      "det": 23430,
+      "abs_det": 23430,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2 × 3 × 5 × 11 × 71"
+    },
+    {
+      "i": 347,
+      "p1": 2351,
+      "p2": 2357,
+      "p3": 2371,
+      "p4": 2377,
+      "matrix": [
+        [
+          2351,
+          2357
+        ],
+        [
+          2371,
+          2377
+        ]
+      ],
+      "det": -120,
+      "abs_det": 120,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^3 × 3 × 5"
+    },
+    {
+      "i": 348,
+      "p1": 2357,
+      "p2": 2371,
+      "p3": 2377,
+      "p4": 2381,
+      "matrix": [
+        [
+          2357,
+          2371
+        ],
+        [
+          2377,
+          2381
+        ]
+      ],
+      "det": -23850,
+      "abs_det": 23850,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 3^2 × 5^2 × 53"
+    },
+    {
+      "i": 349,
+      "p1": 2371,
+      "p2": 2377,
+      "p3": 2381,
+      "p4": 2383,
+      "matrix": [
+        [
+          2371,
+          2377
+        ],
+        [
+          2381,
+          2383
+        ]
+      ],
+      "det": -9544,
+      "abs_det": 9544,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^3 × 1193"
+    },
+    {
+      "i": 350,
+      "p1": 2377,
+      "p2": 2381,
+      "p3": 2383,
+      "p4": 2389,
+      "matrix": [
+        [
+          2377,
+          2381
+        ],
+        [
+          2383,
+          2389
+        ]
+      ],
+      "det": 4730,
+      "abs_det": 4730,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2 × 5 × 11 × 43"
+    },
+    {
+      "i": 351,
+      "p1": 2381,
+      "p2": 2383,
+      "p3": 2389,
+      "p4": 2393,
+      "matrix": [
+        [
+          2381,
+          2383
+        ],
+        [
+          2389,
+          2393
+        ]
+      ],
+      "det": 4746,
+      "abs_det": 4746,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "2 × 3 × 7 × 113"
+    },
+    {
+      "i": 352,
+      "p1": 2383,
+      "p2": 2389,
+      "p3": 2393,
+      "p4": 2399,
+      "matrix": [
+        [
+          2383,
+          2389
+        ],
+        [
+          2393,
+          2399
+        ]
+      ],
+      "det": -60,
+      "abs_det": 60,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 3 × 5"
+    },
+    {
+      "i": 353,
+      "p1": 2389,
+      "p2": 2393,
+      "p3": 2399,
+      "p4": 2411,
+      "matrix": [
+        [
+          2389,
+          2393
+        ],
+        [
+          2399,
+          2411
+        ]
+      ],
+      "det": 19072,
+      "abs_det": 19072,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2^7 × 149"
+    },
+    {
+      "i": 354,
+      "p1": 2393,
+      "p2": 2399,
+      "p3": 2411,
+      "p4": 2417,
+      "matrix": [
+        [
+          2393,
+          2399
+        ],
+        [
+          2411,
+          2417
+        ]
+      ],
+      "det": -108,
+      "abs_det": 108,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 3^3"
+    },
+    {
+      "i": 355,
+      "p1": 2399,
+      "p2": 2411,
+      "p3": 2417,
+      "p4": 2423,
+      "matrix": [
+        [
+          2399,
+          2411
+        ],
+        [
+          2417,
+          2423
+        ]
+      ],
+      "det": -14610,
+      "abs_det": 14610,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2 × 3 × 5 × 487"
+    },
+    {
+      "i": 356,
+      "p1": 2411,
+      "p2": 2417,
+      "p3": 2423,
+      "p4": 2437,
+      "matrix": [
+        [
+          2411,
+          2417
+        ],
+        [
+          2423,
+          2437
+        ]
+      ],
+      "det": 19216,
+      "abs_det": 19216,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2^4 × 1201"
+    },
+    {
+      "i": 357,
+      "p1": 2417,
+      "p2": 2423,
+      "p3": 2437,
+      "p4": 2441,
+      "matrix": [
+        [
+          2417,
+          2423
+        ],
+        [
+          2437,
+          2441
+        ]
+      ],
+      "det": -4954,
+      "abs_det": 4954,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 2477"
+    },
+    {
+      "i": 358,
+      "p1": 2423,
+      "p2": 2437,
+      "p3": 2441,
+      "p4": 2447,
+      "matrix": [
+        [
+          2423,
+          2437
+        ],
+        [
+          2441,
+          2447
+        ]
+      ],
+      "det": -19636,
+      "abs_det": 19636,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "-1 × 2^2 × 4909"
+    },
+    {
+      "i": 359,
+      "p1": 2437,
+      "p2": 2441,
+      "p3": 2447,
+      "p4": 2459,
+      "matrix": [
+        [
+          2437,
+          2441
+        ],
+        [
+          2447,
+          2459
+        ]
+      ],
+      "det": 19456,
+      "abs_det": 19456,
+      "is_prime_det": false,
+      "det_mod12": 4,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2^10 × 19"
+    },
+    {
+      "i": 360,
+      "p1": 2441,
+      "p2": 2447,
+      "p3": 2459,
+      "p4": 2467,
+      "matrix": [
+        [
+          2441,
+          2447
+        ],
+        [
+          2459,
+          2467
+        ]
+      ],
+      "det": 4774,
+      "abs_det": 4774,
+      "is_prime_det": false,
+      "det_mod12": 10,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "NEG",
+        "NEG",
+        "NEG"
+      ],
+      "factors": "2 × 7 × 11 × 31"
+    },
+    {
+      "i": 361,
+      "p1": 2447,
+      "p2": 2459,
+      "p3": 2467,
+      "p4": 2473,
+      "matrix": [
+        [
+          2447,
+          2459
+        ],
+        [
+          2467,
+          2473
+        ]
+      ],
+      "det": -14922,
+      "abs_det": 14922,
+      "is_prime_det": false,
+      "det_mod12": 6,
+      "det_sin_class": "?",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "NEG",
+        "POS"
+      ],
+      "factors": "-1 × 2 × 3^2 × 829"
+    },
+    {
+      "i": 362,
+      "p1": 2459,
+      "p2": 2467,
+      "p3": 2473,
+      "p4": 2477,
+      "matrix": [
+        [
+          2459,
+          2467
+        ],
+        [
+          2473,
+          2477
+        ]
+      ],
+      "det": -9948,
+      "abs_det": 9948,
+      "is_prime_det": false,
+      "det_mod12": 0,
+      "det_sin_class": "ZERO",
+      "pattern": [
+        "NEG",
+        "NEG",
+        "POS",
+        "POS"
+      ],
+      "factors": "-1 × 2^2 × 3 × 829"
+    },
+    {
+      "i": 363,
+      "p1": 2467,
+      "p2": 2473,
+      "p3": 2477,
+      "p4": 2503,
+      "matrix": [
+        [
+          2467,
+          2473
+        ],
+        [
+          2477,
+          2503
+        ]
+      ],
+      "det": 49280,
+      "abs_det": 49280,
+      "is_prime_det": false,
+      "det_mod12": 8,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "NEG",
+        "POS",
+        "POS",
+        "NEG"
+      ],
+      "factors": "2^7 × 5 × 7 × 11"
+    },
+    {
+      "i": 364,
+      "p1": 2473,
+      "p2": 2477,
+      "p3": 2503,
+      "p4": 2521,
+      "matrix": [
+        [
+          2473,
+          2477
+        ],
+        [
+          2503,
+          2521
+        ]
+      ],
+      "det": 34502,
+      "abs_det": 34502,
+      "is_prime_det": false,
+      "det_mod12": 2,
+      "det_sin_class": "IRR",
+      "pattern": [
+        "POS",
+        "POS",
+        "NEG",
+        "POS"
+      ],
+      "factors": "2 × 13 × 1327"
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+[
+  {
+    "n": 2,
+    "primes": [
+      2,
+      3
+    ],
+    "coefficients": [
+      1,
+      -5,
+      6
+    ],
+    "sin_classes": [
+      "POS",
+      "NEG",
+      "OTHER"
+    ],
+    "n_pos": 1,
+    "n_neg": 1,
+    "sum_primes": 5,
+    "product_primes": 6
+  },
+  {
+    "n": 3,
+    "primes": [
+      2,
+      3,
+      5
+    ],
+    "coefficients": [
+      1,
+      -10,
+      31,
+      -30
+    ],
+    "sin_classes": [
+      "POS",
+      "OTHER",
+      "NEG",
+      "OTHER"
+    ],
+    "n_pos": 1,
+    "n_neg": 1,
+    "sum_primes": 10,
+    "product_primes": 30
+  },
+  {
+    "n": 4,
+    "primes": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "coefficients": [
+      1,
+      -17,
+      101,
+      -247,
+      210
+    ],
+    "sin_classes": [
+      "POS",
+      "NEG",
+      "POS",
+      "POS",
+      "OTHER"
+    ],
+    "n_pos": 3,
+    "n_neg": 1,
+    "sum_primes": 17,
+    "product_primes": 210
+  },
+  {
+    "n": 5,
+    "primes": [
+      2,
+      3,
+      5,
+      7,
+      11
+    ],
+    "coefficients": [
+      1,
+      -28,
+      288,
+      -1358,
+      2927,
+      -2310
+    ],
+    "sin_classes": [
+      "POS",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "NEG",
+      "OTHER"
+    ],
+    "n_pos": 1,
+    "n_neg": 1,
+    "sum_primes": 28,
+    "product_primes": 2310
+  },
+  {
+    "n": 6,
+    "primes": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13
+    ],
+    "coefficients": [
+      1,
+      -41,
+      652,
+      -5102,
+      20581,
+      -40361,
+      30030
+    ],
+    "sin_classes": [
+      "POS",
+      "NEG",
+      "OTHER",
+      "OTHER",
+      "POS",
+      "NEG",
+      "OTHER"
+    ],
+    "n_pos": 2,
+    "n_neg": 2,
+    "sum_primes": 41,
+    "product_primes": 30030
+  },
+  {
+    "n": 7,
+    "primes": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17
+    ],
+    "coefficients": [
+      1,
+      -58,
+      1349,
+      -16186,
+      107315,
+      -390238,
+      716167,
+      -510510
+    ],
+    "sin_classes": [
+      "POS",
+      "OTHER",
+      "POS",
+      "OTHER",
+      "NEG",
+      "OTHER",
+      "NEG",
+      "OTHER"
+    ],
+    "n_pos": 2,
+    "n_neg": 2,
+    "sum_primes": 58,
+    "product_primes": 510510
+  },
+  {
+    "n": 8,
+    "primes": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19
+    ],
+    "coefficients": [
+      1,
+      -77,
+      2451,
+      -41817,
+      414849,
+      -2429223,
+      8130689,
+      -14117683,
+      9699690
+    ],
+    "sin_classes": [
+      "POS",
+      "NEG",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "POS",
+      "POS",
+      "OTHER"
+    ],
+    "n_pos": 3,
+    "n_neg": 1,
+    "sum_primes": 77,
+    "product_primes": 9699690
+  },
+  {
+    "n": 9,
+    "primes": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23
+    ],
+    "coefficients": [
+      1,
+      -100,
+      4222,
+      -98190,
+      1376640,
+      -11970750,
+      64002818,
+      -201123530,
+      334406399,
+      -223092870
+    ],
+    "sin_classes": [
+      "POS",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "NEG",
+      "OTHER"
+    ],
+    "n_pos": 1,
+    "n_neg": 1,
+    "sum_primes": 100,
+    "product_primes": 223092870
+  },
+  {
+    "n": 10,
+    "primes": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29
+    ],
+    "coefficients": [
+      1,
+      -129,
+      7122,
+      -220628,
+      4224150,
+      -51893310,
+      411154568,
+      -2057205252,
+      6166988769,
+      -9920878441,
+      6469693230
+    ],
+    "sin_classes": [
+      "POS",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "OTHER",
+      "NEG",
+      "OTHER"
+    ],
+    "n_pos": 1,
+    "n_neg": 1,
+    "sum_primes": 129,
+    "product_primes": 6469693230
+  }
+]
