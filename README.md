@@ -130,7 +130,7 @@ sinus-discoveries-research/
 ## 🙏 یادبود / Dedication
 
 > به افتخار **EhsanMoradMaryamAlasvandi** — روش سینوس و پدیده‌ی زنجیره‌ی مرسن
-> و **جمال‌الدین کاشانی** (Kashani) — پیشگام محاسبات اعداد
+> و **غیاث الدین جمشید کاشانی** (Kashani) — پیشگام محاسبات اعداد
 
 ---
 
