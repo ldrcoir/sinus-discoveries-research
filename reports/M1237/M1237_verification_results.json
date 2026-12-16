@@ -1,0 +1,25 @@
+{
+  "f2_fermat_witness_base": 3,
+  "bogus_factor_claim": "REFUTED (7001833 does not divide M(1237))",
+  "z_factors_claim": "CIRCULAR (Z = Y1*Y2 by construction)",
+  "archive_exhaustive_bound": "no factor q=2474k+1 for k <= 1.0006e11 (checkpointed logs)",
+  "fresh_td": {
+    "k_covered": 5300000000,
+    "primes_tested": 363713158,
+    "factors_found": [],
+    "bound_q": 13112200000001,
+    "bound_digits": 14,
+    "elapsed_s": 386.7
+  },
+  "m1237": {
+    "digits_M": 373,
+    "P70_prime_bpsw": true,
+    "P70_divides_M": true,
+    "C303_digits": 303,
+    "C303_composite_proven": true,
+    "C303_fermat_witness_base": 3,
+    "structure_F1m1_verified": true,
+    "structure_F2m1_verified": true,
+    "final_verdict": "P70 = smallest KNOWN factor; 'no factor below 70/71 digits' is NOT proven; C303 must be factored to settle it."
+  }
+}
