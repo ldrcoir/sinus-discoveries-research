@@ -13,3 +13,7 @@ ecm.resume*
 # OS junk
 .DS_Store
 Thumbs.db
+
+# Pipeline runtime outputs (official copies live in reports/)
+output/
+scripts/mersenne_chains/output/

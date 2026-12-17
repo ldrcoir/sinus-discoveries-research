@@ -233,5 +233,5 @@
 ## فایل‌های ساخته‌شده در این جلسه
 
 - `download/sinus_method/factors_80plus_from_mersenne.json` — ۲۲۵ عامل ۸۰+ رقمی
-- `scripts/mersenne_chain_analysis_v2.py` — اسکریپت تحلیل
+- `scripts/mersenne_chains/chain_02_atlas_to_8000.py` — اسکریپت تحلیل
 - این گزارش به‌صورت متن

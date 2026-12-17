@@ -1,12 +1,27 @@
 # -*- coding: utf-8 -*-
 """
+🌊 زنجیره‌های مرسن — گام ۵: جست‌وجوی عمیق، دور ۱ (The Deep Scan)
+=================================================================
+نقش در خط لوله: متن Zenodo فقط تا k = 100,000 رفته بود؛ این‌جا با
+همان ماشین غربالیِ راستی‌آزمایی M(1237) تا k = 2×10⁸ (دو هزار برابر
+عمیق‌تر) برای هر ۸ عنصر آخر می‌رویم: q = 2kp+1، غربال قطعی اول بودن،
+سپس 2^p ≡ 1 (mod q).
+گام بعدی: chain_06_deep_scan_round2.py (راستی‌آزمایی عوامل تازه)
+
 گسترش جستجوی عامل برای عناصر آخرِ زنجیره‌های تجزیه‌ی مرسن (متن Zenodo).
 متن فقط تا k=100,000 رفته بود؛ این‌جا با همان ماشین غربالیِ راستی‌آزمایی M(1237)
 تا k=2e8 (دو هزار برابر عمیق‌تر) برای هر ۸ عنصر آخر می‌رویم.
 q = 2kp + 1 ، غربال قطعی اول بودن، سپس 2^p ≡ 1 (mod q).
 """
-import math, time
+import math, time, os
 import numpy as np
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT_DIR = os.path.join(HERE, "output")
+os.makedirs(OUT_DIR, exist_ok=True)
+OUT = open(os.path.join(OUT_DIR, "chain_deep_scan_round1.txt"), "w", encoding="utf-8")
+def log(s=""):
+    print(s); OUT.write(s + "\n"); OUT.flush()
 
 def small_prime_list(limit):
     sieve = np.ones(limit + 1, dtype=bool)

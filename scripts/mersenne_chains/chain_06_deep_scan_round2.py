@@ -1,14 +1,25 @@
 # -*- coding: utf-8 -*-
 """
+🌊 زنجیره‌های مرسن — گام ۶: جست‌وجوی عمیق، دور ۲ (The Second Pass)
+===================================================================
+نقش در خط لوله: (۱) راستی‌آزمایی مستقل عوامل تازه‌کشف‌شده‌ی دور ۱ با
+sympy و آزمون تقسیم مستقیم — ۶ عامل جدید از جمله 24024300353 (زنجیره‌ی ۲۹)
+و 456959 (زنجیره‌ی ۷۱، پرش کانینگهام k=1)؛ (۲) یک تکرار دیگر برای
+عناصر جدیدِ آخر زنجیره‌ها.
+گام بعدی: chain_07_deep_scan_round3.py
+
 مرحله ۲ — (۱) راستی‌آزمایی مستقل عوامل تازه‌کشف‌شده با sympy،
          (۲) یک تکرار دیگر: جستجوی عامل برای عناصر جدیدِ آخر زنجیره‌ها.
-خروجی در zenodo_deep_scan_round2.txt هم ذخیره می‌شود.
+خروجی در chain_deep_scan_round2.txt ذخیره می‌شود.
 """
-import math, time, sys
+import math, time, sys, os
 import numpy as np
 from sympy import isprime
 
-OUT = open("/home/z/my-project/download/zenodo_deep_scan_round2.txt", "w", encoding="utf-8")
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT_DIR = os.path.join(HERE, "output")
+os.makedirs(OUT_DIR, exist_ok=True)
+OUT = open(os.path.join(OUT_DIR, "chain_deep_scan_round2.txt"), "w", encoding="utf-8")
 def log(s=""):
     print(s); OUT.write(s + "\n"); OUT.flush()
 

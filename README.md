@@ -101,6 +101,20 @@ sinus-discoveries-research/
 
 ---
 
+## 🆕 بروزرسانی 2026-12-17 / Update 2026-12-17
+
+- **بسته‌ی ارسال Zenodo (فارسی، آماده‌ی فرم)** → `reports/ZENODO_REVIEW/ZENODO_SUBMISSION_FA.md`
+  همه‌ی فیلدهای فرم آپلود: عنوان، چکیده‌ی انگلیسی + فارسی، توضیحات عمیق با جدول
+  اصلاح‌شده‌ی ۹ زنجیره، کلیدواژه‌ها، شناسه‌های مرتبط، مجوزها و راهنمای گام‌به‌گام
+  آپلود — هر ۱۸ اصلاحِ داوری در آن اعمال شده است.
+- **خط لوله‌ی هشت‌گامی زنجیره‌های مرسن با نام‌گذاری نو** → `scripts/mersenne_chains/`
+  کاشفِ پدیده ← اطلسِ زنجیره‌ها ← راستی‌آزماییِ مستقل ← پیشگویِ لوکاس-لمر ←
+  جست‌وجوی عمیق (دور ۱–۳) ← مُهرِ نهایی. هر اسکریپت سند فارسی + مسیرهای
+  خودکفا (ورودی از `reports/`، خروجی به `output/`) دارد.
+  راهنمای کامل: `scripts/mersenne_chains/README.md`
+
+---
+
 ## 🆕 بروزرسانی 2026-12-16 / Update 2026-12-16
 
 - **راستی‌آزمایی کامل M(1237)** → `reports/M1237/M1237_VERIFICATION_REPORT.txt`
@@ -122,8 +136,15 @@ sinus-discoveries-research/
 
 | اسکریپت | وظیفه |
 |---------|-------|
-| `mersenne_chain_phenomenon.py` | تحلیل زنجیره‌ی مرسن p<200 |
-| `mersenne_chain_analysis_v2.py` | تحلیل زنجیره p≤8000 |
+| **`scripts/mersenne_chains/`** | **خط لوله‌ی هشت‌گامی زنجیره‌های مرسن** — راهنما: `scripts/mersenne_chains/README.md` |
+| `chain_01_phenomenon_discovery.py` | کاشفِ پدیده — تحلیل زنجیره‌ی مرسن p<200 |
+| `chain_02_atlas_to_8000.py` | اطلسِ زنجیره‌ها — تحلیل p≤8000 |
+| `chain_03_independent_verification.py` | راستی‌آزمایی مستقل کاتالوگ (۱۸/۱۸ PASS) |
+| `chain_04_lucas_lehmer_oracle.py` | لوکاس-لمر M(23209) + قرارداد k |
+| `chain_05..07_deep_scan_round*.py` | جست‌وجوی عمیق تا k≤2×10⁸ |
+| `chain_08_final_stamp.py` | مُهر نهایی — جدول ۹ زنجیره |
+| `zenodo_review/m1237_rigorous_verification.py` | راستی‌آزمایی کامل M(1237) |
+| `zenodo_review/sinus_jacobi_equivalence.py` | sin(30n°) = ½·(−1/n) |
 | `generate_303_sinus.py` | تولید اعداد ۳۰۳ رقمی |
 | `verify_sinus_303.py` | اعتبارسنجی قضیه سینوس |
 | `three_primes_window_full.py` | پنجره‌ی کشویی ۳ پرایم |

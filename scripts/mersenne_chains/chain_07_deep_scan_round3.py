@@ -1,10 +1,22 @@
 # -*- coding: utf-8 -*-
-"""مرحله ۳ — یک دور دیگر برای عناصر جدید: 274175401، 212661795503، 456717874684562671"""
-import math, time
+"""
+🌊 زنجیره‌های مرسن — گام ۷: جست‌وجوی عمیق، دور ۳ (The Third Pass)
+==================================================================
+نقش در خط لوله: یک دور دیگر برای عناصر جدیدِ دور ۲:
+274175401 (زنجیره‌ی ۷۱)، 212661795503 (زنجیره‌ی ۸۳)،
+456717874684562671 (زنجیره‌ی ۵۳).
+گام بعدی: chain_08_final_stamp.py (مُهر نهایی و جدول اصلاح‌شده)
+
+مرحله ۳ — یک دور دیگر برای عناصر جدید: 274175401، 212661795503، 456717874684562671
+"""
+import math, time, os
 import numpy as np
 from sympy import isprime
 
-OUT = open("/home/z/my-project/download/zenodo_deep_scan_round3.txt", "w", encoding="utf-8")
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT_DIR = os.path.join(HERE, "output")
+os.makedirs(OUT_DIR, exist_ok=True)
+OUT = open(os.path.join(OUT_DIR, "chain_deep_scan_round3.txt"), "w", encoding="utf-8")
 def log(s=""):
     print(s); OUT.write(s + "\n"); OUT.flush()
 

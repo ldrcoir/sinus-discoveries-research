@@ -205,8 +205,8 @@ neg_factors = 3 (فرد) → sin(30·n°) = -0.5 ✓
 
 | اسکریپت | وظیفه |
 |---------|-------|
-| `scripts/mersenne_chain_phenomenon.py` | تحلیل پدیده‌ی زنجیره‌ی مرسن + اعتبارسنجی سینوس روی `p < 200` |
-| `scripts/mersenne_chain_analysis_v2.py` | تحلیل روی `p ≤ 8000` |
+| `scripts/mersenne_chains/chain_01_phenomenon_discovery.py` | تحلیل پدیده‌ی زنجیره‌ی مرسن + اعتبارسنجی سینوس روی `p < 200` |
+| `scripts/mersenne_chains/chain_02_atlas_to_8000.py` | تحلیل روی `p ≤ 8000` |
 | `scripts/generate_303_sinus.py` | تولید اعداد ۳۰۳ رقمی با روش سینوس |
 | `scripts/verify_sinus_303.py` | اعتبارسنجی مستقیم قضیه روی اعداد تولیدشده |
 | `scripts/export_303_sinus.py` | خروجی فایل‌ها از DB |

@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
 """
+🌊 زنجیره‌های مرسن — گام ۱: کاشفِ پدیده (The Phenomenon Discoverer)
+====================================================================
+نقش در خط لوله: نخستین کشف — زنجیره‌ها را روی p < 200 می‌یابد و
+اعتبارسنجی سینوس را روی ۳۴ مرسنِ مرکب اجرا می‌کند.
+گام بعدی: chain_02_atlas_to_8000.py (اطلس کامل تا p ≤ 8000)
+
 پدیده‌ی زنجیره‌ی مرسن — Mersenne Chain Phenomenon
 ================================================
 بررسی: کدام عواملِ اعداد مرسن مرکب M(p) خودشان exponent یک
@@ -28,7 +34,10 @@ sys.set_int_max_str_digits(100000)
 import gmpy2
 from gmpy2 import mpz, is_prime
 
-OUTPUT_DIR = "/home/z/my-project/download/sinus_method"
+# خروجی‌ها کنار همین مجموعه ذخیره می‌شوند (مخزن خودکفا است)
+HERE = os.path.dirname(os.path.abspath(__file__))
+REPO_ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
+OUTPUT_DIR = os.path.join(HERE, "output")
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 # ============================================================
@@ -223,7 +232,8 @@ def main():
     print("=" * 80)
     
     # ۱) فایل factorization‌ها رو تجزیه کن
-    filepath = "/home/z/my-project/download/Mersenne_composite_factorizations_p_lt_200.txt"
+    filepath = os.path.join(REPO_ROOT, "reports", "Mersenne",
+                            "Mersenne_composite_factorizations_p_lt_200.txt")
     print(f"\n📂 فایل: {filepath}")
     factorizations = parse_factorizations(filepath)
     print(f"   تعداد مرسن‌های مرکب تجزیه‌شده: {len(factorizations)}")

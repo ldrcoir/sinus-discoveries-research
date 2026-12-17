@@ -1,8 +1,21 @@
 # -*- coding: utf-8 -*-
-"""راستی‌آزمایی مستقل عوامل دور ۲/۳ + تولید جدول نهایی زنجیره‌های اصلاح‌شده"""
+"""
+🌊 زنجیره‌های مرسن — گام ۸: مُهرِ نهایی (The Final Stamp)
+=========================================================
+نقش در خط لوله: راستی‌آزمایی مستقل عوامل دورهای ۲/۳ با sympy و
+تولید جدول نهاییِ ۹ زنجیره‌ی اصلاح‌شده — خروجیِ همین جدول در متن
+Zenodo و در reports/ZENODO_REVIEW/corrected_chains.txt آمده است.
+این آخرین گام خط لوله است.
+
+راستی‌آزمایی مستقل عوامل دور ۲/۳ + تولید جدول نهایی زنجیره‌های اصلاح‌شده
+"""
+import os
 from sympy import isprime
 
-OUT = open("/home/z/my-project/download/zenodo_corrected_chains.txt", "w", encoding="utf-8")
+HERE = os.path.dirname(os.path.abspath(__file__))
+OUT_DIR = os.path.join(HERE, "output")
+os.makedirs(OUT_DIR, exist_ok=True)
+OUT = open(os.path.join(OUT_DIR, "chain_final_table.txt"), "w", encoding="utf-8")
 def log(s=""):
     print(s); OUT.write(s + "\n"); OUT.flush()
 

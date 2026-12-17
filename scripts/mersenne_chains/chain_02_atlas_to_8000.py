@@ -1,20 +1,30 @@
 #!/usr/bin/env python3
 """
+🌊 زنجیره‌های مرسن — گام ۲: اطلسِ زنجیره‌ها (The Chain Atlas)
+=============================================================
+نقش در خط لوله: نقشه‌ی کامل پدیده روی p ≤ 8000 — ۱۰۹۰ زنجیره‌ی
+شکسته‌ی TYPE-B و مسیرهای زنجیره‌ای بر اساس تجزیه‌های کامل A136030.
+گام بعدی: chain_03_independent_verification.py (راستی‌آزمایی مستقل)
+
 بررسی پدیده‌ی زنجیره‌ی مرسن روی فایل بزرگ (p ≤ 8000)
 """
 import sys, os, re, json
 from collections import defaultdict
 sys.set_int_max_str_digits(100000)
-sys.path.insert(0, '/home/z/my-project/scripts')
 
-from mersenne_chain_phenomenon import (
+# وارد کردن گام ۱ از همان پوشه (مخزن خودکفا — بدون مسیر بیرونی)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+from chain_01_phenomenon_discovery import (
     MERSENNE_PRIME_EXPONENTS,
     find_mersenne_chains,
     analyze_sinus_method_on_mersennes,
 )
 from gmpy2 import mpz, is_prime
 
-OUTPUT_DIR = "/home/z/my-project/download/sinus_method"
+HERE = os.path.dirname(os.path.abspath(__file__))
+REPO_ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
+OUTPUT_DIR = os.path.join(HERE, "output")
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 
@@ -72,7 +82,8 @@ def main():
     print("🔗 پدیده‌ی زنجیره‌ی مرسن — تحلیل روی p ≤ 8000")
     print("=" * 80)
     
-    filepath = "/home/z/my-project/download/A136030_Mersenne_composite_factorizations_to_8000.txt"
+    filepath = os.path.join(REPO_ROOT, "reports", "A136030",
+                            "A136030_Mersenne_composite_factorizations_to_8000.txt")
     facts = parse_factorizations_v2(filepath)
     print(f"\n📂 تعداد مرسن‌های مرکب فاکتوربندی‌شده (FULLY FACTORED): {len(facts)}")
     
