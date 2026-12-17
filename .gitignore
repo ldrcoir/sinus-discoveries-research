@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Runtime / temp artifacts (kept out of the repo on purpose)
+*.pid
+*.bu
+*.bu2
+ecm.resume*
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
